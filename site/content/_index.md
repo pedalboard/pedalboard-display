@@ -19,4 +19,3 @@ and 2 OLED display ports for real-time effect parameter visualization.
 
 - [Main Board](https://pedalboard.github.io/pedalboard-hw/latest/) — carrier board and MIDI controller
 - [Sound Card](https://pedalboard.github.io/pedalboard-soundcard/latest/) — I²S audio codec HAT
-
