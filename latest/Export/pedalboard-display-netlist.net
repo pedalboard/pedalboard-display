@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-display/pedalboard-display/pedalboard-display.kicad_sch")
-		(date "2026-05-13T11:36:34")
-		(tool "Eeschema 10.0.1-10.0.1~ubuntu25.10.1")
+		(date "2026-12-21T20:30:27")
+		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "433e909")
+			(name "GIT_HASH") "1703c77")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -316,7 +316,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -364,7 +364,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -412,7 +412,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 433e909")
+					(value "Git commit: 1703c77")
 				)
 				(comment
 					(number "4")
@@ -469,7 +469,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -529,7 +529,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -589,7 +589,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -655,7 +655,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -715,7 +715,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -762,7 +762,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -809,7 +809,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -856,7 +856,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -903,7 +903,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -953,7 +953,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1003,7 +1003,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1053,7 +1053,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1103,7 +1103,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1159,7 +1159,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1222,7 +1222,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1288,7 +1288,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1354,7 +1354,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1414,7 +1414,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1477,7 +1477,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1534,7 +1534,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1586,7 +1586,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")
@@ -1644,7 +1644,7 @@
 			)
 			(property
 				(name "Sheetname")
-				(value "")
+				(value "pedalboard-display")
 			)
 			(property
 				(name "Sheetfile")

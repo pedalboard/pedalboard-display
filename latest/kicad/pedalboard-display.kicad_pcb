@@ -142,6 +142,8 @@
 			(outputdirectory "")
 		)
 	)
+	(property "GIT_HASH" "1703c77")
+	(property "REVISION" "dev")
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "00b2647a-a591-459e-aa1e-70f7d78b3a1c")
