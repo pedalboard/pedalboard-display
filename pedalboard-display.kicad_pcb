@@ -142,8 +142,6 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "unknown")
-	(property "REVISION" "dev")
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "00b2647a-a591-459e-aa1e-70f7d78b3a1c")
@@ -307,14 +305,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 4.440442 71.556537 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7fa9e90f-fc17-4f63-871a-ee43451e94ce")
+			(uuid "befed121-fc23-5553-b955-1a08e8c99132")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -470,14 +468,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 232 141.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "87e22e96-e9ec-42e3-a4fa-fd3b86b33d55")
+			(uuid "b67cf246-f4e2-5205-8292-94c8e6a21271")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -631,14 +629,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 393.88715 36.177605 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b38c3523-b023-49aa-b944-d51ac5709208")
+			(uuid "623b1a74-06d0-5c06-b7dd-8c9620e290d0")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -901,14 +899,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 123.85383 88.081416 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a57bef60-c10c-413a-962e-94a2fa2b9720")
+			(uuid "ff77a807-d0e8-542f-aa4f-ced148849712")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1171,14 +1169,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 315 -49 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "25cb7718-cf2f-4ced-97c9-f21af679058b")
+			(uuid "daef7d14-514f-5db0-a28e-0586e222b389")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1441,14 +1439,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 264.774991 -59.279455 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1e117443-aeb2-4dc3-8d4b-930343771fad")
+			(uuid "103f1233-679c-54ad-9da6-ffd9c9215697")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -1811,14 +1809,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 232 144 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f8dad51b-88ac-45fd-a7ca-f704d3b16f97")
+			(uuid "d7cd747c-1887-5f09-9bb4-59f328656597")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2081,14 +2079,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 113.44 173.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2c4d595b-b80f-48dc-ac70-33aa788c26cc")
+			(uuid "99a403e0-c27f-50a4-a26a-9af20e5c3c44")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2242,14 +2240,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 42.224365 -2.083475 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "97d5be84-0794-4b5f-ac68-d9c6c3251a62")
+			(uuid "fb9543cb-a5c3-500d-a02f-4c3eca8d452b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2405,14 +2403,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 236.35383 23.129511 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3f18b213-3033-4168-8886-1d7d9b331487")
+			(uuid "c89489d9-a1c4-5da5-9288-7759f6963c03")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2675,14 +2673,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 88.320555 -70.116796 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "142d7bb2-635b-427f-9f10-3b92e1a63739")
+			(uuid "bf20c4f2-c509-51b9-91cd-8dca21d61260")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -2838,14 +2836,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 82 144 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "68fcef4f-69e1-4d6f-8ea8-4faa1eb6d0fd")
+			(uuid "f950a5b1-9d7f-5986-a46d-ad11e53d1c16")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3108,14 +3106,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 41.940442 136.508442 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5a73fde3-1091-4bfc-b4f6-d513be0cb188")
+			(uuid "b19cb01d-7a15-5a73-922b-fda72ac30101")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3271,14 +3269,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 382 141.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c30d6548-45f6-4456-9659-0d9c00d2ee7b")
+			(uuid "73699871-45a8-5723-af2d-acd4309d9f80")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3432,14 +3430,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 278.458948 182.38715 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "83c4c5df-1094-4366-80d7-65b2835c760f")
+			(uuid "37c5b9a8-36b9-57b4-b05b-406a2f417260")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3702,14 +3700,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 14.507042 242.88715 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44448baa-a5ad-485b-9ded-4a70c16d70c3")
+			(uuid "f9181285-7566-5871-a481-3f2b5fe46668")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3972,14 +3970,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 40 100 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "94e14a7c-31a6-4ddc-8ac2-1fc75f054ffb")
+			(uuid "25f19233-0748-559a-9fc3-4f2e75d4a9ee")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4242,14 +4240,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -20.458947 58.64617 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ffa1cebb-9509-4fdc-877c-cd426870c339")
+			(uuid "14ab8372-ecc3-5a3b-80b2-145902ad09e1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4512,14 +4510,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 232 248 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fba9c87f-5d5f-4a54-a2fa-4729a2ca3e3a")
+			(uuid "8f7ac584-2b9c-5897-b6f9-5c46ccc88da4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -4782,14 +4780,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 308 78 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c830c0e1-c9a6-4637-ac54-bd451a7127ab")
+			(uuid "944d214b-0308-5077-b569-c550c5f3fe90")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5052,14 +5050,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 224.146171 257.822395 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7e4fad7d-924e-441c-9317-165bfc8bbe79")
+			(uuid "e48f103c-dc18-5150-b95c-39aeaf0767f7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5322,14 +5320,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80668010-bf0c-45ff-b7c2-cf2cbf8ef237")
+			(uuid "082f714e-d360-537c-8682-ed203d9ab3d4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5483,14 +5481,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 115 175 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "548a0167-18a8-49ff-886b-a8c507649367")
+			(uuid "d01b7c64-d574-5969-bd41-855e81317620")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5753,14 +5751,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 31.861604 185.051382 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "898f5d59-abdc-4f44-9041-db9c55332fb0")
+			(uuid "b9d6ff65-899c-5972-9f40-5f66e3ee9cbe")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -5916,14 +5914,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 113 49 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "29b779ac-8fea-416c-9156-d554feda112f")
+			(uuid "2871205a-6201-5ebd-a0ca-00e1f609b883")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6186,14 +6184,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -31.251597 20.967452 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b2387976-baed-407e-8f4f-9bd3f5a34d98")
+			(uuid "00cee1f4-cb8e-5f8c-ba2a-1c928a140557")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6349,14 +6347,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 306.867913 4.774991 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "312007ed-5d98-4543-8fad-5cb3d01de6b6")
+			(uuid "c2160a76-62ac-5b35-8161-a1a57c43e8fc")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6619,14 +6617,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -46.458947 65.612849 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "27af437c-8199-49c8-88df-225210831ed6")
+			(uuid "12ea93be-d8df-5719-9620-c9453fb163e8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6889,14 +6887,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 40.132087 -62.77499 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7adfca53-1853-47dc-81b0-56aa09a2da17")
+			(uuid "3450e297-3aa4-5ea4-b51a-6497453fc736")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7159,14 +7157,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 153.601896 277.657504 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7b806cf0-2a89-4a2f-92f8-4085f1ba00b7")
+			(uuid "c7ad679d-0d91-53f1-8fcb-3b073b40b195")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7322,14 +7320,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 193 -97 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62c37846-7c31-4db0-9e22-fa4df77a6a57")
+			(uuid "31cc5272-206b-58d5-bbed-57e7f5a55711")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7592,14 +7590,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 66.61285 270.870489 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cbd7b0e1-a205-4ed9-b5c7-cc9fe6306dff")
+			(uuid "9578e46a-82ea-54e8-9b5f-dd5f6dc46892")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7862,14 +7860,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "48cf8ef1-7fe1-40ce-bbee-7d42c0a0ca24")
+			(uuid "bd858e77-b238-5eb3-a9cf-16fbfc2ba6e9")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8132,14 +8130,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 62.320555 -77.083475 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cf6115a8-5c2d-4bf1-b934-a576dfbb138e")
+			(uuid "d92eb375-243d-58f4-ae2b-060e6c024d3a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8295,14 +8293,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 1.132088 73.225009 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e1579903-26b0-4182-aee1-372ac4305e9c")
+			(uuid "606d393d-6de3-576c-921e-01dce18f220f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8781,14 +8779,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 119 245 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "22dcf1cd-6a15-476f-9878-4024fe14854f")
+			(uuid "714c4eeb-ba7d-5857-9e9b-ddbc1be2d112")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9051,14 +9049,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -4.353829 120.870489 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d4dd21f2-91c0-4112-b147-aa693edf0fc8")
+			(uuid "1b67ea83-b2d9-52b4-bfee-3bdda899a14d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9431,14 +9429,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dd5c1905-f53d-402d-a7cb-8b26c423065e")
+			(uuid "e41c3768-3a81-5d95-931e-c083eb5646a7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9592,14 +9590,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 152.274991 5.672451 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fe04e894-4d83-4772-903f-2be75c82a032")
+			(uuid "7db26300-d398-5818-a7b2-a2f1b6f94c35")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9862,14 +9860,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 67.492959 5.11285 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "19b9653a-6cb5-47cb-bbdc-0fb927829c2a")
+			(uuid "4356e402-8dc9-5719-b2ac-859e17df45fc")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10132,14 +10130,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 170.207583 163.865141 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ffb24d67-b7b7-4499-bd64-70fb25389e08")
+			(uuid "7c0b79b4-c587-5340-a19b-6ab2c5f87d5c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10295,14 +10293,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 177.774066 333.637905 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ef466abb-fd81-43e4-b9d7-c0a30776cc7a")
+			(uuid "9f435161-9157-5193-810e-f9d393a8438f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10458,14 +10456,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8d7b5f45-3006-412e-9db5-0e524810dee1")
+			(uuid "2564cae2-2666-58b3-bfcf-021724bbbbcf")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10728,14 +10726,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -9.660563 35.54629 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cbdb3b0b-2300-4f6f-8772-facb16520346")
+			(uuid "18a7ddd8-7407-53e6-9b22-14dfd1c8481b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10891,14 +10889,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -47.203502 65.434132 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0ceb5080-8154-4d05-9450-0c13d85430f0")
+			(uuid "a3ae773e-a7e0-5491-8780-50a6ec4251d5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11054,14 +11052,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 263 -101 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c85e0561-1779-4e76-beba-64da1df066ad")
+			(uuid "cfcc23af-c343-5d92-a483-04d8999f6f74")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11324,14 +11322,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 180.458948 183.353829 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eac0d7d6-9138-4cce-82ce-84c15074cf59")
+			(uuid "0bcab328-e068-51ea-a94c-b2b0a9374248")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11594,14 +11592,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b2a8a32e-1794-486b-9699-4a1d0acc9164")
+			(uuid "f2cdebee-78dd-593e-a542-407b555dd2ae")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11755,14 +11753,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 42.44 168.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "db9d7a4d-b343-41d8-9e7e-fc99be927b1d")
+			(uuid "340bed91-a39d-5d8b-961f-2f9a90f05ffa")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11916,14 +11914,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 165 101 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "adcaa191-eefd-4295-be33-f37d8f279406")
+			(uuid "7b409594-78b2-5503-a67c-0e0483a94fb8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12186,14 +12184,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 348.853829 -41.822395 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d236275-a67b-4c70-ba8d-eacc39671f44")
+			(uuid "29a06ece-0648-563a-855d-06e8f9fde521")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12456,14 +12454,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 157.853829 -113.822395 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8407339a-e51e-4394-8d2a-81dbd6eeed9e")
+			(uuid "feb56e5b-d563-5e4c-92e1-b7ecd621be42")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12726,14 +12724,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -83 147 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e539495f-842a-40e5-b1f2-5150ac78f821")
+			(uuid "bc0cc5b1-69ab-512d-ace3-7bb84776123a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12996,14 +12994,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 165.38715 -22.87049 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f64992a5-0818-461e-bb87-cffebc080067")
+			(uuid "038f98c0-42f3-5a9a-9233-f6602266da3c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13266,14 +13264,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 382 245.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4959f3b4-8d2d-4a66-8f2d-707706e2c1a6")
+			(uuid "58cad5e1-5efc-5e56-a63e-4fc3bdba9589")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13427,14 +13425,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 82 141.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "47ecc1d3-2c6c-48cf-aa78-e9c78ff6d194")
+			(uuid "d1fe8e2a-d338-5d12-90e3-bf2d194b09d1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13588,14 +13586,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 419.196141 142.176733 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5073f729-7b9a-429d-97ba-9e188d23b3d0")
+			(uuid "b6507558-489c-533c-906c-17c96b9204bd")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13751,14 +13749,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 382 144 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5d1db007-d35a-45c5-8f8d-89e778fe630b")
+			(uuid "fb1feb2c-288a-58d5-8327-cb333c76c525")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14021,14 +14019,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 129.148366 41.308468 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e5f36852-7072-4262-b68c-e6854d5c06aa")
+			(uuid "5f955212-e0bf-5220-b165-cf87e1fdbfdb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14184,14 +14182,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 159.115045 -114.595342 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6f3e0995-b054-4e6e-9bc5-866e506a2dc3")
+			(uuid "2b5bb83d-f07f-51be-a980-e23a0f1367e3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14347,14 +14345,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 168.887151 166.081416 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ad38bfbb-7547-47f5-8bf9-068ce151d9b4")
+			(uuid "58e2c3de-0b0a-501c-9aff-47648b72366d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14617,14 +14615,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 40.863494 -63.004637 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d5e933c4-836d-4e65-b4bb-a19f27b1756f")
+			(uuid "943589fe-7b07-5ee7-a8f8-81ff7784a861")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -14780,14 +14778,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 166.916008 42.274991 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa31120d-5aa3-46fe-a560-cacd6098f451")
+			(uuid "2d13cfa2-353b-5f79-9737-ab2501ff160b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15049,14 +15047,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 128 -58 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a6e039d7-4368-4d22-ac89-5413e6a3de68")
+			(uuid "366ae12e-02ac-5ae4-8196-3ade7241c6f8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15210,14 +15208,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 13.649991 240.157504 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4784e42-c9eb-40bb-9135-7c2cc1bc9746")
+			(uuid "048226ba-4222-5c5d-a433-89ec97f59714")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15373,14 +15371,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -10.410852 96.146171 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c1ac37ce-d3ee-4a61-bfc0-0c58f7597961")
+			(uuid "cd9ff5e8-4dbb-59cc-94a8-f6cafc37139b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15643,14 +15641,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 82 248 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7969f96b-3326-4cc5-95de-b51624ec50b0")
+			(uuid "39782dde-8672-53bb-8ca3-ec5524d01704")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15913,14 +15911,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 112.036207 -99.052402 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e8c36c82-955b-4083-928f-2f1efbc1d2eb")
+			(uuid "21c51473-c033-55e4-85b4-2a3caf557959")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16077,12 +16075,12 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.aliexpress.com/item/1005005253671396.html"
+		(property "IPN" "DS-001"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eaa5b8df-1e71-4554-8432-d4b77acd2b15")
+			(uuid "a5c356f9-a2e3-5148-ac75-bfba81811a41")
 			(effects
 				(font
 					(size 1 1)
@@ -16554,14 +16552,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "01720fa2-8474-442b-aab0-3702d54fd68b")
+			(uuid "9c173233-9a9d-50db-8b9e-e3ce1b7cd6f7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16824,14 +16822,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 5.725009 72.327549 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6b7d9301-db06-4d11-8cbc-2d9b248b2dd8")
+			(uuid "a55cc666-df51-54c1-8afd-c27fc2efe847")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17094,14 +17092,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -30.507041 21.14617 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d584ab41-d404-4f87-8e4f-cc719efeaf78")
+			(uuid "dd814612-57a6-58e0-bee2-64e447cdbc23")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17364,14 +17362,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 240 26 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2c4ced4c-ae24-40b4-9e47-dd40311d0796")
+			(uuid "3a961bfb-82e3-592f-8b66-f21ad1285f12")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17634,14 +17632,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -11.155407 95.967452 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c67d0c6-9b11-49c3-b18f-a27667b3032f")
+			(uuid "c013db89-83a4-5b82-bbd3-2b690f027fde")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -17797,14 +17795,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 188 -26 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f43b65a8-8edc-4a70-b0f3-db6329ed142b")
+			(uuid "5e684421-7367-5dfb-a902-3a0fa7e91a3e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -18175,14 +18173,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 382 248 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7bd5fdb5-3b4b-44a7-bde1-e974b5c429c1")
+			(uuid "11e8d647-d0db-5a57-9935-55638821dadb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -18445,14 +18443,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 118 -22 0)
+		(property "IPN" "D-006"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9507af84-d020-481a-885e-d834268c5b28")
+			(uuid "986af1e2-c77c-5aa9-9a6e-c5a22c898cc9")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -18715,14 +18713,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 167.701295 39.564573 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d82c982e-a9e0-4053-9695-a9a6be5caced")
+			(uuid "25156f27-3e07-588e-b540-05654dd2a538")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -18878,14 +18876,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fafdbeb6-dc06-49ac-8006-1a41d88b5877")
+			(uuid "bb5852a3-9a97-5bb2-bfcd-703b949d6478")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19039,14 +19037,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -47.225934 203.734094 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6b1fa8dc-0ad1-40a0-a255-350308d54164")
+			(uuid "902b3108-fbfb-593a-bc15-7cd8ab61507d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19202,14 +19200,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 266.095423 -61.49573 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78e1f158-d9cb-4d57-917d-2311e8a478e7")
+			(uuid "ae0c71a4-d906-5e78-b766-1fa3947b14ae")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19365,14 +19363,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 293.553801 315.157504 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c9185f81-3933-4570-9135-6ddf5523f72b")
+			(uuid "5588de98-cf40-5cba-a37b-d244d3d0f1cc")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19528,14 +19526,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fcc4278b-b60a-415f-a57e-b3a57ad3f9a7")
+			(uuid "c937fdc2-c1ad-5c6e-ac2d-f66143adb767")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19689,14 +19687,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -41.853829 55.918584 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "21660826-7cb9-4861-a6af-ee64796a20ed")
+			(uuid "1e2d0ffb-07dc-5c82-a1ba-7de9e1ea4aee")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19959,14 +19957,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 39.649991 143.124183 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4f16f2ac-0673-4bd1-b2a1-9259f4e62687")
+			(uuid "e72fb48b-6080-5865-ac2b-243908e22712")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20330,14 +20328,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 117.44 243.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ca5a7f8e-044e-480b-8a1a-9517ebca3e45")
+			(uuid "d7886e79-2f3d-5989-a13e-3d83b008653b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20491,14 +20489,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3e41b950-2bd3-4c06-9ef0-34bb53aea55e")
+			(uuid "0956c227-e4dc-5977-bf9e-646eab70ffa9")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -20871,14 +20869,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 110.307386 190.686 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "042eaf16-a975-4281-9528-3e96a816d091")
+			(uuid "7a69b93e-1e66-5c0a-928f-9c00cf2b69ee")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21034,14 +21032,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 237.674262 20.913235 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "846dd123-9924-4c2f-8976-0c73caa122f4")
+			(uuid "e1d9b2e9-1132-54e3-8808-2922e0d5935d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21197,14 +21195,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 33.146171 185.822395 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b1cddd98-8308-4ad1-9f32-7455ae2e8a9a")
+			(uuid "53ee343d-8b88-5486-9198-4dc872a3e574")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21467,14 +21465,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 40.507042 145.853829 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ed9a7c54-7877-4a28-af8b-4edf938f2dbf")
+			(uuid "45214e51-1909-542c-ad29-4e9b84b54176")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -21845,14 +21843,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 111.646171 192.870489 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d98f5a85-6436-47f2-99ac-bc9b8557aa69")
+			(uuid "3278a474-be59-5c0d-b6d0-bb9712727ca1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22115,14 +22113,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 65.274064 268.686 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "59ed6872-4a7e-416a-a0e9-7daf10a1b043")
+			(uuid "9ad84a2f-b857-514e-874d-39e0ceaeea78")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22278,14 +22276,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 158 75.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d1847cfb-7c52-427c-ad36-a029e68e51df")
+			(uuid "71b487fe-b4b2-5c4b-b4c7-8f7d08c628d9")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22439,14 +22437,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 67 297 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "19bbfafe-970c-46eb-9a71-034135eb052b")
+			(uuid "3487f888-364a-573d-a53a-e95044d47d62")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22809,14 +22807,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0.387532 73.04629 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44f25aa2-f313-4808-a021-34273b9788c5")
+			(uuid "8ae3497c-7dd8-5600-ba1a-1e12fd3335d6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -22972,14 +22970,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b45a386-0b18-4071-86fa-7ed770b841e4")
+			(uuid "71ef7a18-e5d1-5273-bac1-d837996b41f4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23133,14 +23131,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d82fb734-41c3-4c84-9d75-618a727a09cc")
+			(uuid "61b32fce-d292-5298-99b5-16c67d3da5c3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23403,14 +23401,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 78.272459 -32.616796 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d80db0e-3dba-4263-9ba8-04722e09881b")
+			(uuid "bc0ccc14-4c67-5cc2-bd9b-14a5a826fda1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23566,14 +23564,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 194.53 -98.47 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b2d9e9cf-44c4-44d5-b545-748ca4776030")
+			(uuid "4eb41f58-6398-5345-b747-64c338d4277f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23727,14 +23725,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -13.171717 211.051382 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "46eb355d-d1c6-4540-b6bf-f84e0ddf72a2")
+			(uuid "a3ed3bc2-eaa1-5df2-8f7b-35a114872d97")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -23890,14 +23888,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 154.458948 280.38715 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d83dbbba-2043-4b4b-adfe-40639a19fbce")
+			(uuid "40c1a15a-02e0-5162-8c63-1509d286037c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24160,14 +24158,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -32.56 93.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f6acb42b-2f34-45e3-b2d9-f163e88ed555")
+			(uuid "c729564c-9541-5e2a-9b57-5879b2b74de1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24321,14 +24319,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -2.192613 125.734094 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "855a899f-fd3b-4868-95c4-17b38720c603")
+			(uuid "25a7e6fe-c332-5297-9b0e-368dd0099e84")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24484,14 +24482,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -9.56 220.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "80ecb43c-55d2-45be-8703-044fbdcc6899")
+			(uuid "76d73e75-472b-5a15-a130-559cb0d63635")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24645,14 +24643,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 127.058956 100.545345 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6e58e1a5-fe78-4350-9070-47d83996c72f")
+			(uuid "b5d057bc-98eb-5567-a790-531b4d284968")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24808,14 +24806,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 125.174262 85.865141 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "838cbd45-a2a0-45a1-b29c-2af74d4c8453")
+			(uuid "1b7fb05b-0451-5c18-a1dc-5a9f2e42df62")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -24971,14 +24969,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -0.853828 127.918584 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0410698c-bdd5-401c-91a5-3601000f4c47")
+			(uuid "82f28c9d-5f1d-50d5-9f99-8b97bffdc786")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -25241,14 +25239,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -8.916007 35.725009 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "99de1529-fed9-4ce5-b6f8-0e0f0d79d2bf")
+			(uuid "a72debed-b4f3-548f-94ff-1edbea8adfb1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -25511,14 +25509,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -57.251597 27.934131 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "79a9f55d-8f81-486e-ad1f-156deeba78ad")
+			(uuid "52d7df61-f427-5782-b7b2-c15768fef377")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -25674,14 +25672,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -84.56 145.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "35789948-eaac-4b7f-90bf-ac31932ac8eb")
+			(uuid "93e9ab29-d904-5ad1-9ec3-0ea565b40bde")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -25935,14 +25933,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -36.410852 103.11285 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3abda4e-9d3f-4566-a8d4-43dd5961181e")
+			(uuid "5ea96d6a-8441-59bb-ba20-bc02a0a2d9c3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -26205,14 +26203,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 253.244235 82.643412 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0c8a2bcd-8a08-4dfb-8b68-4024bc0f3c50")
+			(uuid "5a24252a-c8ee-5642-bed8-f5fdefec23ff")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -26368,14 +26366,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 51.541053 -39.353829 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "935854b1-c51a-4f3b-b495-a5d64fd16226")
+			(uuid "812225dd-d71c-5c11-b3b8-c365000a3b66")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -26638,14 +26636,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 294.410853 317.88715 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ba27f985-230c-4518-96c1-007fb597603c")
+			(uuid "0a4b1be1-3169-5dfa-9454-a25e8d59fdf7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -26908,14 +26906,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 77.541053 -32.38715 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f392fcb2-32f8-4338-a4bd-8e2840209713")
+			(uuid "8c901b55-f59a-5b39-b303-e41b57ce0b64")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27178,14 +27176,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -56.507041 28.112849 0)
+		(property "IPN" "D-006"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a2a8b86-da4b-449c-a81b-ba45f4549c7c")
+			(uuid "2c51d7b1-17ca-5d18-8c72-9e1de0ce55d3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27448,14 +27446,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 279.244235 179.676733 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "42284c16-dcae-4e16-91bc-d568409a3a47")
+			(uuid "b51eb8ff-651c-5ff4-9979-2dc736505812")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27611,14 +27609,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 158 78 0)
+		(property "IPN" "D-006"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c78b9667-9249-416c-b02e-926570bfb029")
+			(uuid "81ac6f6e-31f9-5efb-89bb-fdaedc204ede")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -27881,14 +27879,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 267.867913 140.774991 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "78d95449-ef3c-4704-81fb-aee2b5fdf4e1")
+			(uuid "b289a44a-8f11-5860-81f8-205db6880d27")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28151,14 +28149,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -45.887149 205.918584 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a0f46b24-90a1-4da7-9fce-121011eede53")
+			(uuid "3a2c9a69-258d-5864-be82-f7991b51e1cb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28421,14 +28419,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 252.458948 85.353829 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "615a5813-3525-4a48-baa1-2f8301620dcd")
+			(uuid "28f18a36-c7a7-5339-8cf2-687256220fec")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28691,14 +28689,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 61.589148 -76.853829 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a3b350d4-80d9-4604-ad25-bee1b884fe6d")
+			(uuid "c60cb269-3349-5b7e-9e6a-d09a3ef9ab1d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28961,14 +28959,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 308 75.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9c835de2-820f-4db7-a0ef-cb18f7cd62a9")
+			(uuid "d33a36d2-31e8-5bc8-ae3c-b3fb1766889e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29122,14 +29120,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 267.010861 138.045345 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "205b876d-1258-467c-9f2c-1123c6e0cab4")
+			(uuid "e6e12a3d-b454-52bd-b544-b1a38ba91319")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29285,14 +29283,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 114.53 47.53 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cdad38b0-ad7c-4a36-9cba-43b63b4fcb63")
+			(uuid "6dc8a3ec-d668-5cd4-a2e9-50c9ef702155")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29447,14 +29445,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c172f52c-8b13-4a12-8541-23141864f01d")
+			(uuid "a7a3ee7b-9f6d-5688-8080-ec4b147825ea")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29717,14 +29715,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 43.22501 137.279454 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "86d3f00b-d6f1-4ab0-96fe-8112f30558d5")
+			(uuid "57d61122-ea1b-5367-b7cf-4448e2b1b7c7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29987,14 +29985,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -49.38715 146.870489 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "de861bce-a5fa-4f00-9689-c4b3c1e1cc49")
+			(uuid "32d9337b-33ac-56b0-ac75-34be8e46cc86")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30257,14 +30255,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -21.203502 58.467453 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "dd211bb2-0888-455f-8518-d7f1aafeeba1")
+			(uuid "b17fd312-7188-5177-a03e-062a3a100f1b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30420,14 +30418,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 112.507042 122.853829 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8ec3ff86-26b4-4940-b797-697a2e9da6d9")
+			(uuid "1c514fe0-472b-599e-a7fc-211c1533cb10")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30690,14 +30688,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 65.44 295.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1d09de00-10c5-40be-8774-dfd4bea59b61")
+			(uuid "b561bd3c-1301-5326-8f38-a5a27fea5bed")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30851,14 +30849,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 44 170 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "212b38e8-febb-4f23-8cf1-68022e6c36fd")
+			(uuid "7eb1cba1-f5b1-5696-847c-2d3a9e19f902")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -31121,14 +31119,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 392.410853 47.853829 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4822e1fb-6730-4774-a9d2-2cd6ef231a4c")
+			(uuid "f7947588-0820-5ffe-9b3a-cb87a18857ce")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -31391,14 +31389,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 189.53 -27.47 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7a5a8694-1188-4921-ae0d-c95ca4c4f4ac")
+			(uuid "a3cf319f-7bae-58a2-901d-f4f713afb126")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -31552,14 +31550,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e770751f-b15c-4339-8154-edbb2cf288a2")
+			(uuid "e7e50022-5faa-5dd7-bbb5-560f90cab457")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -31822,14 +31820,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 166.53 99.53 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9d12b734-4762-4c54-aff9-cfc5149ef289")
+			(uuid "554768d1-01c7-5c25-861d-52811faee206")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -31983,14 +31981,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/walsin-technology-corporation/WR04X3300FTL/13239224"
-			(at 189 67 90)
+		(property "IPN" "R-021"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "065366d1-b548-4f6c-ba63-8cb9b84cb932")
+			(uuid "f63c8de6-b634-5de6-87d0-8f4a3358d33a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32144,14 +32142,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 307.653201 2.064573 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "300be3d3-0387-4e82-a8c3-b20b4654ff76")
+			(uuid "3c11ab39-4dd3-5d8c-8ca7-150dd00bce13")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32307,14 +32305,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 110.774991 -98.279455 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b8ebb112-f5fc-4679-b96f-ac4a09614f07")
+			(uuid "4cc82032-75e3-59b9-a842-649c0fad6af6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32577,14 +32575,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 232 245.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d34994c7-a524-457d-998a-b105746c9b95")
+			(uuid "68ea20f1-6d71-58fc-851e-49e3480e58d7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32738,14 +32736,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 222.807387 255.637905 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b525a04f-f303-442e-9779-3b7837065efd")
+			(uuid "693b7fc4-771e-5201-9ada-4d22fb93be3f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -32901,14 +32899,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -37.155407 102.934131 0)
+		(property "IPN" "C-017"
+			(at 0 0 330)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "745ebce7-0b3b-44de-998c-9458e447c00a")
+			(uuid "16e9fa71-2e74-51ea-9c5e-671ac1bd8fc0")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33064,14 +33062,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 393.196141 45.143412 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3cb56657-3109-476c-9f99-ed3ea7646a30")
+			(uuid "fb7c69e0-703d-5104-8cbc-ee8bb1ebe1f6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33227,14 +33225,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 281.387151 101.129511 0)
+		(property "IPN" "D-006"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4278960a-0a4d-466c-8a64-72be604dcc63")
+			(uuid "d3c2d0ba-4594-5a0f-b777-1fb102e6bbc6")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33497,14 +33495,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "68fbdfe6-3def-4d9a-ab35-9138e11083d6")
+			(uuid "37f923e5-5db7-5233-b3de-d396d677f18e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33767,14 +33765,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 418.410853 144.88715 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "44253aee-c440-459c-afa2-ebc7a68c4a24")
+			(uuid "232383f0-fac7-5461-b06c-91ec62d23914")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34037,14 +34035,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 179.11285 335.822395 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "eebe725a-0261-4c47-b193-3e358eb2fafd")
+			(uuid "fa5f5d5a-c59c-565f-a7b1-d23f31479962")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34307,14 +34305,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -31 95 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d2c0d9da-5e47-40a2-a66e-113d3d4fff4f")
+			(uuid "aaf63d78-a780-594f-a099-fd553ba2dfbb")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34577,14 +34575,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fa965f70-b48d-4eba-84e6-aeac2a7b7da7")
+			(uuid "103d1410-01dd-5eb8-aaaa-bffd8cb529b4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -34738,14 +34736,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -8 222 0)
+		(property "IPN" "D-006"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e03def2a-1b5d-4000-96ac-a14f212d3da3")
+			(uuid "c8f6376f-2747-5c83-8564-c67837fc2f60")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35008,14 +35006,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 264.53 -102.47 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2ff73553-71de-446a-89c7-b3ad74295cab")
+			(uuid "99f7ff8a-cbf9-5931-8185-3bd916efb1ed")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35169,14 +35167,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -43.138396 55.147572 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bfffccfb-ec0e-431d-89db-21de6343c2ab")
+			(uuid "6b189844-9746-51c6-bba7-06c89f682cbe")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35332,14 +35330,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 350.174261 -44.038669 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fb676679-25ef-4578-8d83-fa4c084568d1")
+			(uuid "60140310-4ad4-598f-a7eb-fbe90a3a3589")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35495,14 +35493,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 153.595423 3.456175 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d04a4502-63db-41fd-b5ee-bfdc9254f3c7")
+			(uuid "f352b506-5d52-5105-8886-cbef2aaeefac")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35659,14 +35657,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "503054e0-b751-4da6-b497-4154f043873e")
+			(uuid "0664d118-ff0e-562e-b620-c7be006355e4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35929,14 +35927,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 84.725009 111.327549 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "70a17a3c-27b7-4af1-be44-2d4b2564653d")
+			(uuid "4df24da6-bc22-5be2-9adf-e753161c0eaf")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36199,14 +36197,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 197.225009 176.279454 0)
+		(property "IPN" "D-006"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cc7a4cd9-dc4f-4fa8-be5c-efa4f55d6724")
+			(uuid "44dea46b-7e52-5eff-956d-cb03c7622ed3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36469,14 +36467,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 87.589148 -69.88715 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "afacf839-44ff-4319-b4f6-b8bc819eb3ad")
+			(uuid "23a84122-d8a0-5783-a7bd-27913dae4f1a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36739,14 +36737,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 68.224365 4.883204 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "11b31668-89b0-4a8b-92a1-b632c556fe8a")
+			(uuid "8924c127-c1ee-5867-9787-c29547abd299")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36902,14 +36900,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 139.29233 217.176733 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a0814fc0-3dc8-478d-843c-00cfa569e396")
+			(uuid "913b428e-5b57-52c8-b3f4-df9c43292730")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37065,14 +37063,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 41.492959 -1.853829 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "981d6e80-b295-4b24-9914-8e3b296fab6c")
+			(uuid "f0413079-107d-54a0-a5fd-0bcde0d0705d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37335,14 +37333,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 119.53 -23.47 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0d8997d2-a8cb-4be5-b1ca-29aa3a570e9a")
+			(uuid "019bdf19-fe9a-5f9a-bd8d-b820372c49b1")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37496,14 +37494,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 127.88715 42.081416 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4c73eda9-677c-41d9-a575-5376b69451ee")
+			(uuid "8555efb2-183b-51e0-85f4-c09ee590369b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37766,14 +37764,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 82 245.06 0)
+		(property "IPN" "C-017"
+			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d566293c-43e2-4deb-a59b-e7aaa23fe5b7")
+			(uuid "d5a9f9fd-6146-5cee-a32d-39ed1ef1f2a8")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -37927,14 +37925,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 30.815399 -25.504637 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "08fd943b-105d-47ff-8efe-2c2c088d6147")
+			(uuid "64380504-ba18-5d36-96da-883894ba7b4a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38090,14 +38088,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -86.88715 81.918584 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6ccd72c9-3758-4c77-ab21-376e0d807213")
+			(uuid "d6813e00-2da7-5dbe-895d-4c2d36d5c351")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38460,14 +38458,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -50.671717 146.099477 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f60adc83-1fc5-42af-afcb-2b6097932df6")
+			(uuid "e10323d4-ab21-5072-907e-9de30d0611fa")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38623,14 +38621,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 166.648366 -23.643437 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "aec52bde-b728-4e62-ac34-340350aeb4be")
+			(uuid "f6844afb-ac54-5fad-a753-78620a17b850")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38786,14 +38784,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 320.410853 220.853829 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "362b26cd-5e86-41da-964e-4bc3067c357b")
+			(uuid "c0ad1b6d-6ea7-5523-b9a5-8a90a8e87aa7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -39056,14 +39054,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 179.601896 180.624183 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "429bd0c3-bd12-442c-b250-48135def7e62")
+			(uuid "b280640e-8a26-592f-95ff-cb221c461270")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -39319,14 +39317,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 127.916008 103.274991 0)
+		(property "IPN" "D-006"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ae5bdc95-d2cf-4804-909e-70e937e7c04f")
+			(uuid "7c73df1c-8e66-509e-ba52-ee6f6619a983")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -39589,14 +39587,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 202.88715 -87.822395 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1c9740b6-74a3-4c10-b5c7-fdf2f765891d")
+			(uuid "6b2fed4f-a542-50fa-830c-b2775be7ce61")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -39859,14 +39857,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 204.148366 -88.595342 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4c886166-d24e-4f9e-bd64-0ea0eba2cfba")
+			(uuid "73474cdc-828a-502a-95d7-6cc099210d7a")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40022,14 +40020,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "9a0f853c-c65c-4444-88f2-bd4a6da748ba")
+			(uuid "0e8014a5-03fe-5257-8f16-3a94ddbc893f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40291,14 +40289,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 153 -83 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d21db33a-20c3-4637-8d8d-0577c1a773ed")
+			(uuid "cc412e80-8f13-51fb-bc34-f7e1f1e7dc9e")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40452,14 +40450,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "88e954e3-4f92-4060-85d1-7b5fdc8d80ab")
+			(uuid "ea379485-b0ac-577a-82ef-9d3f3bbe1aa5")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40613,14 +40611,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 195.886225 174.094965 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "25342b45-198b-47c2-93cd-796f35536501")
+			(uuid "da00330b-bf29-5745-97bc-79dc3abe7609")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40776,14 +40774,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 319.553801 218.124183 0)
+		(property "IPN" "C-017"
+			(at 0 0 210)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fdc37016-fb2c-46bd-991e-f19fed58a5d5")
+			(uuid "5bbb8982-0afa-53bc-9434-fb11e57ea391")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40939,14 +40937,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 395.207582 33.961331 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1647f44a-d19c-4c92-8962-3fe1257d5569")
+			(uuid "aaa3be7c-eccc-5231-b3b8-489c4ade4e7d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41102,14 +41100,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 121.615045 -49.643437 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "c2ff4158-72c4-4071-a069-9fd641131c23")
+			(uuid "269660e1-579c-5929-a55e-f72fa79cf511")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41265,14 +41263,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 241.53 24.53 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "26b948a1-e76e-48a4-b383-c897c1d57a40")
+			(uuid "921e9f85-66b9-533d-bf3c-7e842c2e228d")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41426,14 +41424,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 84.115045 15.308468 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "37f1eee0-bb53-4a4d-a5b0-ce57f2efe802")
+			(uuid "8a8f85f2-ebab-5922-b0dd-a7ec6474c2c7")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41589,14 +41587,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 52.272459 -39.583475 0)
+		(property "IPN" "C-017"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2490a132-ae5f-4424-86bc-e21be693d809")
+			(uuid "d2f07835-cc52-5bdd-8818-57d83ab97fa0")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -41852,14 +41850,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 83.386227 109.143059 0)
+		(property "IPN" "C-017"
+			(at 0 0 240)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "548f139b-8693-4fe1-98d5-6a76244ce7a7")
+			(uuid "523d6eb7-c3c4-52a6-bfe4-37911e2841b3")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -42015,14 +42013,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 138.507042 219.88715 0)
+		(property "IPN" "D-006"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ad30a979-255e-4d88-8953-742703d23fea")
+			(uuid "83f193d0-26d3-5d88-9088-e2c34d559b9b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -42286,12 +42284,12 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.aliexpress.com/item/1005005253671396.html"
+		(property "IPN" "DS-001"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1d32ffb6-12a0-4753-9750-57472c8124d2")
+			(uuid "44932fd0-e863-53fb-9c2b-2a9869d0e7cc")
 			(effects
 				(font
 					(size 1 1)
@@ -42763,14 +42761,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 82.853829 16.081416 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62f533a1-a58a-4b55-b2b1-ffd81fe5c91b")
+			(uuid "600ea6f1-2b82-583d-82c8-fbfa9a2cb366")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -43133,14 +43131,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 316.53 -50.47 0)
+		(property "IPN" "C-017"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cfb3e674-3f62-4e7e-b1a0-0c5fe322fdaa")
+			(uuid "1bc46805-546c-595f-b5ca-395a40b30c77")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -43294,14 +43292,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 120.353829 -48.87049 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cc06c111-c47a-4cdb-a86e-5d0646894830")
+			(uuid "4b1d6229-ddfa-514c-960f-4f376c83b30b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -43564,14 +43562,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 113.29233 120.143412 0)
+		(property "IPN" "C-017"
+			(at 0 0 150)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d2d6479d-5aa7-499e-b4f1-b102e73b230d")
+			(uuid "e88e46b7-8a2e-5626-b685-136289819f36")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -43727,14 +43725,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -88.171717 81.147572 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "829606a0-80ff-4b31-833b-b2030c0ecf4b")
+			(uuid "b4ea47e9-2d04-5ba7-9a93-2fffa65f4311")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -43890,14 +43888,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -11.88715 211.822395 0)
+		(property "IPN" "D-006"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ddb43ec0-900f-4d16-b541-b22b85af7907")
+			(uuid "4df5331f-7a92-51af-90cf-a3998eaed69f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -44270,14 +44268,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 282.707583 98.913235 0)
+		(property "IPN" "C-017"
+			(at 0 0 120)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "56dbdad1-2a62-4aca-8c21-ae06faa4b011")
+			(uuid "5a25fd73-ddfd-5e1e-a227-f4a39d9db5ce")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -44433,14 +44431,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 73.274991 -33.327549 0)
+		(property "IPN" "D-006"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "47b9f282-5b9e-4828-98fe-edd736b671f7")
+			(uuid "d33d1486-b978-5279-bbb9-9005c0ef56da")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -44703,14 +44701,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 38.44 98.56 0)
+		(property "IPN" "C-017"
+			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f4e504c4-cfb0-4526-852b-e3ba06fd395f")
+			(uuid "17435f79-0f07-5638-9075-5b9182d3ef51")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -44864,14 +44862,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 74.536207 -34.100497 0)
+		(property "IPN" "C-017"
+			(at 0 0 60)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f79364da-600e-4a45-b497-3ef4b77ee8e7")
+			(uuid "50beb379-615c-508a-ac61-5415ca7fd835")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -45027,14 +45025,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -5.638396 120.099477 0)
+		(property "IPN" "C-017"
+			(at 0 0 300)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "15916bd6-bd6d-4dfc-a3bb-de4d02f69f1e")
+			(uuid "f5c46056-e335-5a42-8c33-4b65c0fa8f58")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -45190,14 +45188,14 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 30.083993 -25.27499 0)
+		(property "IPN" "D-006"
+			(at 0 0 30)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "8a88b989-b24a-4257-adf5-1ef0f4abaae2")
+			(uuid "a63e906e-4da7-5bef-8b8f-5ceab1ff57d4")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -45803,15 +45801,15 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833"
-			(at 0 0 180)
+		(property "IPN" "J-014"
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b35a480e-9d50-4ac1-9ea2-cfe7432cbce0")
+			(uuid "cbf69dba-65e4-5564-80a9-e5bd5a4b456c")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -46317,15 +46315,15 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832"
-			(at 0 0 180)
+		(property "IPN" "J-013"
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "71a855e9-1d1b-4ba6-82e2-6ba3e96d6d77")
+			(uuid "e5862bea-991c-593c-b459-49f0ce64fc7f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -47366,15 +47364,15 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832"
-			(at 0 0 180)
+		(property "IPN" "J-013"
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "63a10de9-195b-4755-8f8e-6729c2f786e8")
+			(uuid "94037ead-293e-508a-a792-5e0dacf57d8b")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -117645,6 +117643,19 @@
 		(layer "Edge.Cuts")
 		(uuid "90a9e2f9-34cd-4c23-9035-c6bee46881a8")
 	)
+	(gr_text "VOL"
+		(at 60.3 29.6 0)
+		(layer "F.SilkS" knockout)
+		(uuid "ff5b430c-3c8c-49cf-bea2-a6392373edc2")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "MODE"
 		(at 91.95 51.1 0)
 		(layer "F.SilkS" knockout)
@@ -117671,19 +117682,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "VOL"
-		(at 60.3 29.6 0)
-		(layer "F.SilkS" knockout)
-		(uuid "ff5b430c-3c8c-49cf-bea2-a6392373edc2")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "GAIN"
 		(at 134.1 29.6 0)
 		(layer "F.SilkS" knockout)
@@ -117692,19 +117690,6 @@
 			(font
 				(size 1.5 1.5)
 				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "A"
-		(at 31.05 112.1 0)
-		(layer "F.SilkS" knockout)
-		(uuid "9ea65a0c-0af0-4584-b2e0-7d0211f0c17a")
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.5)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -117723,10 +117708,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "B"
-		(at 106.05 112.1 0)
+	(gr_text "A"
+		(at 31.05 112.1 0)
 		(layer "F.SilkS" knockout)
-		(uuid "c79411fd-709d-4624-a48c-b5ff876a61d2")
+		(uuid "9ea65a0c-0af0-4584-b2e0-7d0211f0c17a")
 		(effects
 			(font
 				(size 2 2)
@@ -117749,10 +117734,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "C"
-		(at 181.05 112.1 0)
+	(gr_text "B"
+		(at 106.05 112.1 0)
 		(layer "F.SilkS" knockout)
-		(uuid "63183b29-2dd3-411c-ae05-fd4222ccac37")
+		(uuid "c79411fd-709d-4624-a48c-b5ff876a61d2")
 		(effects
 			(font
 				(size 2 2)
@@ -117766,6 +117751,19 @@
 		(at 181.05 60.1 0)
 		(layer "F.SilkS" knockout)
 		(uuid "be88ca88-8b27-4748-89a1-b4a4fb64e754")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "C"
+		(at 181.05 112.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "63183b29-2dd3-411c-ae05-fd4222ccac37")
 		(effects
 			(font
 				(size 2 2)

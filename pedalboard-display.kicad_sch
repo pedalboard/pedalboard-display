@@ -3048,7 +3048,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 64.77 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3222,7 +3222,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832"
+		(property "IPN" "J-013"
 			(at 144.78 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -3393,7 +3393,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 52.07 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3637,7 +3637,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.aliexpress.com/item/1005005253671396.html"
+		(property "IPN" "DS-001"
 			(at 119.38 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -4144,7 +4144,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+		(property "IPN" "D-006"
 			(at 91.44 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4548,7 +4548,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832"
+		(property "IPN" "J-013"
 			(at 115.57 128.27 0)
 			(hide yes)
 			(show_name no)
@@ -4721,7 +4721,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.aliexpress.com/item/1005005253671396.html"
+		(property "IPN" "DS-001"
 			(at 160.02 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -5124,7 +5124,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/walsin-technology-corporation/WR04X3300FTL/13239224"
+		(property "IPN" "R-021"
 			(at 168.91 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5525,7 +5525,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833"
+		(property "IPN" "J-014"
 			(at 67.31 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -5623,7 +5623,7 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+		(property "IPN" "C-017"
 			(at 78.74 125.73 0)
 			(hide yes)
 			(show_name no)
