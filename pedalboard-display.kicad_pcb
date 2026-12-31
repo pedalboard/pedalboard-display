@@ -142,8 +142,6 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "unknown")
-	(property "REVISION" "dev")
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
 		(uuid "00b2647a-a591-459e-aa1e-70f7d78b3a1c")
@@ -307,19 +305,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 4.440442 71.556537 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7fa9e90f-fc17-4f63-871a-ee43451e94ce")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -332,6 +317,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -482,19 +468,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 232 141.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "87e22e96-e9ec-42e3-a4fa-fd3b86b33d55")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -507,6 +480,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -655,19 +629,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 393.88715 36.177605 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b38c3523-b023-49aa-b944-d51ac5709208")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -680,6 +641,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -937,19 +899,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 123.85383 88.081416 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a57bef60-c10c-413a-962e-94a2fa2b9720")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -962,6 +911,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -1219,19 +1169,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 315 -49 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "25cb7718-cf2f-4ced-97c9-f21af679058b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -1244,6 +1181,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -1501,19 +1439,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 264.774991 -59.279455 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1e117443-aeb2-4dc3-8d4b-930343771fad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -1526,6 +1451,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -1883,19 +1809,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 232 144 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f8dad51b-88ac-45fd-a7ca-f704d3b16f97")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -1908,6 +1821,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2165,19 +2079,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 113.44 173.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2c4d595b-b80f-48dc-ac70-33aa788c26cc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -2190,6 +2091,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2338,19 +2240,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 42.224365 -2.083475 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "97d5be84-0794-4b5f-ac68-d9c6c3251a62")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -2363,6 +2252,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2513,19 +2403,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 236.35383 23.129511 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3f18b213-3033-4168-8886-1d7d9b331487")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -2538,6 +2415,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2795,19 +2673,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 88.320555 -70.116796 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "142d7bb2-635b-427f-9f10-3b92e1a63739")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -2820,6 +2685,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2970,19 +2836,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 82 144 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "68fcef4f-69e1-4d6f-8ea8-4faa1eb6d0fd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -2995,6 +2848,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3252,19 +3106,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 41.940442 136.508442 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5a73fde3-1091-4bfc-b4f6-d513be0cb188")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -3277,6 +3118,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3427,19 +3269,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 382 141.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c30d6548-45f6-4456-9659-0d9c00d2ee7b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -3452,6 +3281,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3600,19 +3430,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 278.458948 182.38715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "83c4c5df-1094-4366-80d7-65b2835c760f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -3625,6 +3442,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3882,19 +3700,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 14.507042 242.88715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "44448baa-a5ad-485b-9ded-4a70c16d70c3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -3907,6 +3712,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -4164,19 +3970,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 40 100 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "94e14a7c-31a6-4ddc-8ac2-1fc75f054ffb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -4189,6 +3982,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -4446,19 +4240,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -20.458947 58.64617 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ffa1cebb-9509-4fdc-877c-cd426870c339")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -4471,6 +4252,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -4728,19 +4510,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 232 248 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fba9c87f-5d5f-4a54-a2fa-4729a2ca3e3a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -4753,6 +4522,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5010,19 +4780,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 308 78 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c830c0e1-c9a6-4637-ac54-bd451a7127ab")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -5035,6 +4792,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5292,19 +5050,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 224.146171 257.822395 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7e4fad7d-924e-441c-9317-165bfc8bbe79")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -5317,6 +5062,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5574,19 +5320,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80668010-bf0c-45ff-b7c2-cf2cbf8ef237")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -5599,6 +5332,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5747,19 +5481,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 115 175 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "548a0167-18a8-49ff-886b-a8c507649367")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -5772,6 +5493,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6029,19 +5751,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 31.861604 185.051382 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "898f5d59-abdc-4f44-9041-db9c55332fb0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -6054,6 +5763,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6204,19 +5914,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 113 49 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "29b779ac-8fea-416c-9156-d554feda112f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -6229,6 +5926,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6486,19 +6184,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -31.251597 20.967452 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2387976-baed-407e-8f4f-9bd3f5a34d98")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -6511,6 +6196,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6661,19 +6347,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 306.867913 4.774991 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "312007ed-5d98-4543-8fad-5cb3d01de6b6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -6686,6 +6359,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6943,19 +6617,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -46.458947 65.612849 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "27af437c-8199-49c8-88df-225210831ed6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -6968,6 +6629,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7225,19 +6887,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 40.132087 -62.77499 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7adfca53-1853-47dc-81b0-56aa09a2da17")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -7250,6 +6899,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7507,19 +7157,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 153.601896 277.657504 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7b806cf0-2a89-4a2f-92f8-4085f1ba00b7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -7532,6 +7169,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7682,19 +7320,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 193 -97 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "62c37846-7c31-4db0-9e22-fa4df77a6a57")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -7707,6 +7332,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7964,19 +7590,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 66.61285 270.870489 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cbd7b0e1-a205-4ed9-b5c7-cc9fe6306dff")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -7989,6 +7602,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -8246,19 +7860,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "48cf8ef1-7fe1-40ce-bbee-7d42c0a0ca24")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -8271,6 +7872,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -8528,19 +8130,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 62.320555 -77.083475 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cf6115a8-5c2d-4bf1-b934-a576dfbb138e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -8553,6 +8142,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -8703,19 +8293,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 1.132088 73.225009 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e1579903-26b0-4182-aee1-372ac4305e9c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -8728,6 +8305,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -9201,19 +8779,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 119 245 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "22dcf1cd-6a15-476f-9878-4024fe14854f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -9226,6 +8791,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -9483,19 +9049,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -4.353829 120.870489 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d4dd21f2-91c0-4112-b147-aa693edf0fc8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -9508,6 +9061,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -9875,19 +9429,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dd5c1905-f53d-402d-a7cb-8b26c423065e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -9900,6 +9441,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10048,19 +9590,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 152.274991 5.672451 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fe04e894-4d83-4772-903f-2be75c82a032")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -10073,6 +9602,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10330,19 +9860,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 67.492959 5.11285 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19b9653a-6cb5-47cb-bbdc-0fb927829c2a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -10355,6 +9872,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10612,19 +10130,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 170.207583 163.865141 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ffb24d67-b7b7-4499-bd64-70fb25389e08")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -10637,6 +10142,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10787,19 +10293,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 177.774066 333.637905 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ef466abb-fd81-43e4-b9d7-c0a30776cc7a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -10812,6 +10305,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10962,19 +10456,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8d7b5f45-3006-412e-9db5-0e524810dee1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -10987,6 +10468,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11244,19 +10726,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -9.660563 35.54629 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cbdb3b0b-2300-4f6f-8772-facb16520346")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -11269,6 +10738,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11419,19 +10889,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -47.203502 65.434132 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0ceb5080-8154-4d05-9450-0c13d85430f0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -11444,6 +10901,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11594,19 +11052,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 263 -101 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c85e0561-1779-4e76-beba-64da1df066ad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -11619,6 +11064,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11876,19 +11322,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 180.458948 183.353829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eac0d7d6-9138-4cce-82ce-84c15074cf59")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -11901,6 +11334,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -12158,19 +11592,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2a8a32e-1794-486b-9699-4a1d0acc9164")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -12183,6 +11604,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -12331,19 +11753,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 42.44 168.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "db9d7a4d-b343-41d8-9e7e-fc99be927b1d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -12356,6 +11765,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -12504,19 +11914,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 165 101 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "adcaa191-eefd-4295-be33-f37d8f279406")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -12529,6 +11926,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -12786,19 +12184,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 348.853829 -41.822395 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0d236275-a67b-4c70-ba8d-eacc39671f44")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -12811,6 +12196,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13068,19 +12454,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 157.853829 -113.822395 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8407339a-e51e-4394-8d2a-81dbd6eeed9e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -13093,6 +12466,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13350,19 +12724,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -83 147 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e539495f-842a-40e5-b1f2-5150ac78f821")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -13375,6 +12736,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13632,19 +12994,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 165.38715 -22.87049 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f64992a5-0818-461e-bb87-cffebc080067")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -13657,6 +13006,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13914,19 +13264,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 382 245.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4959f3b4-8d2d-4a66-8f2d-707706e2c1a6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -13939,6 +13276,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14087,19 +13425,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 82 141.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "47ecc1d3-2c6c-48cf-aa78-e9c78ff6d194")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -14112,6 +13437,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14260,19 +13586,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 419.196141 142.176733 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5073f729-7b9a-429d-97ba-9e188d23b3d0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -14285,6 +13598,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14435,19 +13749,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 382 144 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5d1db007-d35a-45c5-8f8d-89e778fe630b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -14460,6 +13761,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14717,19 +14019,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 129.148366 41.308468 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e5f36852-7072-4262-b68c-e6854d5c06aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -14742,6 +14031,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14892,19 +14182,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 159.115045 -114.595342 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6f3e0995-b054-4e6e-9bc5-866e506a2dc3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -14917,6 +14194,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15067,19 +14345,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 168.887151 166.081416 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ad38bfbb-7547-47f5-8bf9-068ce151d9b4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -15092,6 +14357,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15349,19 +14615,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 40.863494 -63.004637 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d5e933c4-836d-4e65-b4bb-a19f27b1756f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -15374,6 +14627,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15524,19 +14778,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 166.916008 42.274991 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fa31120d-5aa3-46fe-a560-cacd6098f451")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -15549,6 +14790,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15805,19 +15047,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 128 -58 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a6e039d7-4368-4d22-ac89-5413e6a3de68")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -15830,6 +15059,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/37ab7d37-debe-4d7f-80c9-610703bb4b63")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -15978,19 +15208,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 13.649991 240.157504 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f4784e42-c9eb-40bb-9135-7c2cc1bc9746")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -16003,6 +15220,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -16153,19 +15371,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -10.410852 96.146171 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c1ac37ce-d3ee-4a61-bfc0-0c58f7597961")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -16178,6 +15383,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -16435,19 +15641,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 82 248 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7969f96b-3326-4cc5-95de-b51624ec50b0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -16460,6 +15653,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -16717,19 +15911,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 112.036207 -99.052402 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e8c36c82-955b-4083-928f-2f1efbc1d2eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -16742,6 +15923,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -16886,19 +16068,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "69e7147d-90dd-4707-8b17-ef56fbb063eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.aliexpress.com/item/1005005253671396.html"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eaa5b8df-1e71-4554-8432-d4b77acd2b15")
 			(effects
 				(font
 					(size 1 1)
@@ -17383,19 +16552,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "01720fa2-8474-442b-aab0-3702d54fd68b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -17408,6 +16564,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -17665,19 +16822,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 5.725009 72.327549 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6b7d9301-db06-4d11-8cbc-2d9b248b2dd8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -17690,6 +16834,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -17947,19 +17092,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -30.507041 21.14617 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d584ab41-d404-4f87-8e4f-cc719efeaf78")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -17972,6 +17104,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -18229,19 +17362,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 240 26 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2c4ced4c-ae24-40b4-9e47-dd40311d0796")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -18254,6 +17374,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -18511,19 +17632,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -11.155407 95.967452 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9c67d0c6-9b11-49c3-b18f-a27667b3032f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -18536,6 +17644,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -18686,19 +17795,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 188 -26 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f43b65a8-8edc-4a70-b0f3-db6329ed142b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -18711,6 +17807,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19076,19 +18173,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 382 248 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7bd5fdb5-3b4b-44a7-bde1-e974b5c429c1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -19101,6 +18185,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19358,19 +18443,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 118 -22 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9507af84-d020-481a-885e-d834268c5b28")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -19383,6 +18455,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19640,19 +18713,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 167.701295 39.564573 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d82c982e-a9e0-4053-9695-a9a6be5caced")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -19665,6 +18725,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19815,19 +18876,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fafdbeb6-dc06-49ac-8006-1a41d88b5877")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -19840,6 +18888,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19988,19 +19037,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -47.225934 203.734094 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6b1fa8dc-0ad1-40a0-a255-350308d54164")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -20013,6 +19049,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20163,19 +19200,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 266.095423 -61.49573 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "78e1f158-d9cb-4d57-917d-2311e8a478e7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -20188,6 +19212,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20338,19 +19363,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 293.553801 315.157504 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c9185f81-3933-4570-9135-6ddf5523f72b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -20363,6 +19375,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20513,19 +19526,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fcc4278b-b60a-415f-a57e-b3a57ad3f9a7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -20538,6 +19538,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20686,19 +19687,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -41.853829 55.918584 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "21660826-7cb9-4861-a6af-ee64796a20ed")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -20711,6 +19699,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20968,19 +19957,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 39.649991 143.124183 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4f16f2ac-0673-4bd1-b2a1-9259f4e62687")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -20993,6 +19969,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -21351,19 +20328,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 117.44 243.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ca5a7f8e-044e-480b-8a1a-9517ebca3e45")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -21376,6 +20340,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -21524,19 +20489,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3e41b950-2bd3-4c06-9ef0-34bb53aea55e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -21549,6 +20501,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -21916,19 +20869,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 110.307386 190.686 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "042eaf16-a975-4281-9528-3e96a816d091")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -21941,6 +20881,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22091,19 +21032,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 237.674262 20.913235 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "846dd123-9924-4c2f-8976-0c73caa122f4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -22116,6 +21044,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22266,19 +21195,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 33.146171 185.822395 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b1cddd98-8308-4ad1-9f32-7455ae2e8a9a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -22291,6 +21207,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22548,19 +21465,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 40.507042 145.853829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ed9a7c54-7877-4a28-af8b-4edf938f2dbf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -22573,6 +21477,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22938,19 +21843,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 111.646171 192.870489 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d98f5a85-6436-47f2-99ac-bc9b8557aa69")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -22963,6 +21855,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23220,19 +22113,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 65.274064 268.686 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "59ed6872-4a7e-416a-a0e9-7daf10a1b043")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -23245,6 +22125,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23395,19 +22276,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 158 75.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d1847cfb-7c52-427c-ad36-a029e68e51df")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -23420,6 +22288,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23568,19 +22437,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 67 297 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19bbfafe-970c-46eb-9a71-034135eb052b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -23593,6 +22449,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23950,19 +22807,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0.387532 73.04629 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "44f25aa2-f313-4808-a021-34273b9788c5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -23975,6 +22819,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24125,19 +22970,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3b45a386-0b18-4071-86fa-7ed770b841e4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -24150,6 +22982,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24298,19 +23131,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d82fb734-41c3-4c84-9d75-618a727a09cc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -24323,6 +23143,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24580,19 +23401,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 78.272459 -32.616796 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0d80db0e-3dba-4263-9ba8-04722e09881b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -24605,6 +23413,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24755,19 +23564,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 194.53 -98.47 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2d9e9cf-44c4-44d5-b545-748ca4776030")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -24780,6 +23576,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24928,19 +23725,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -13.171717 211.051382 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "46eb355d-d1c6-4540-b6bf-f84e0ddf72a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -24953,6 +23737,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25103,19 +23888,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 154.458948 280.38715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d83dbbba-2043-4b4b-adfe-40639a19fbce")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -25128,6 +23900,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25385,19 +24158,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -32.56 93.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f6acb42b-2f34-45e3-b2d9-f163e88ed555")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -25410,6 +24170,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25558,19 +24319,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -2.192613 125.734094 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "855a899f-fd3b-4868-95c4-17b38720c603")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -25583,6 +24331,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25733,19 +24482,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -9.56 220.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "80ecb43c-55d2-45be-8703-044fbdcc6899")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -25758,6 +24494,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25906,19 +24643,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 127.058956 100.545345 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6e58e1a5-fe78-4350-9070-47d83996c72f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -25931,6 +24655,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26081,19 +24806,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 125.174262 85.865141 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "838cbd45-a2a0-45a1-b29c-2af74d4c8453")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -26106,6 +24818,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26256,19 +24969,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -0.853828 127.918584 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0410698c-bdd5-401c-91a5-3601000f4c47")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -26281,6 +24981,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26538,19 +25239,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -8.916007 35.725009 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "99de1529-fed9-4ce5-b6f8-0e0f0d79d2bf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -26563,6 +25251,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26820,19 +25509,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -57.251597 27.934131 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "79a9f55d-8f81-486e-ad1f-156deeba78ad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -26845,6 +25521,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26995,19 +25672,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -84.56 145.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "35789948-eaac-4b7f-90bf-ac31932ac8eb")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -27020,6 +25684,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -27268,19 +25933,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -36.410852 103.11285 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a3abda4e-9d3f-4566-a8d4-43dd5961181e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -27293,6 +25945,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -27550,19 +26203,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 253.244235 82.643412 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0c8a2bcd-8a08-4dfb-8b68-4024bc0f3c50")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -27575,6 +26215,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -27725,19 +26366,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 51.541053 -39.353829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "935854b1-c51a-4f3b-b495-a5d64fd16226")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -27750,6 +26378,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28007,19 +26636,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 294.410853 317.88715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ba27f985-230c-4518-96c1-007fb597603c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -28032,6 +26648,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28289,19 +26906,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 77.541053 -32.38715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f392fcb2-32f8-4338-a4bd-8e2840209713")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -28314,6 +26918,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28571,19 +27176,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -56.507041 28.112849 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6a2a8b86-da4b-449c-a81b-ba45f4549c7c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -28596,6 +27188,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28853,19 +27446,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 279.244235 179.676733 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "42284c16-dcae-4e16-91bc-d568409a3a47")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -28878,6 +27458,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -29028,19 +27609,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 158 78 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c78b9667-9249-416c-b02e-926570bfb029")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -29053,6 +27621,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -29310,19 +27879,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 267.867913 140.774991 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "78d95449-ef3c-4704-81fb-aee2b5fdf4e1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -29335,6 +27891,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -29592,19 +28149,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -45.887149 205.918584 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a0f46b24-90a1-4da7-9fce-121011eede53")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -29617,6 +28161,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -29874,19 +28419,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 252.458948 85.353829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "615a5813-3525-4a48-baa1-2f8301620dcd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -29899,6 +28431,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30156,19 +28689,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 61.589148 -76.853829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a3b350d4-80d9-4604-ad25-bee1b884fe6d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -30181,6 +28701,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30438,19 +28959,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 308 75.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9c835de2-820f-4db7-a0ef-cb18f7cd62a9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -30463,6 +28971,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30611,19 +29120,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 267.010861 138.045345 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "205b876d-1258-467c-9f2c-1123c6e0cab4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -30636,6 +29132,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30786,19 +29283,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 114.53 47.53 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cdad38b0-ad7c-4a36-9cba-43b63b4fcb63")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -30811,6 +29295,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30960,19 +29445,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c172f52c-8b13-4a12-8541-23141864f01d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -30985,6 +29457,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/2331e5d3-3cd3-4a55-af6b-dbc1c0e6bb8d")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -31242,19 +29715,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 43.22501 137.279454 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "86d3f00b-d6f1-4ab0-96fe-8112f30558d5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -31267,6 +29727,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31524,19 +29985,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -49.38715 146.870489 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "de861bce-a5fa-4f00-9689-c4b3c1e1cc49")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -31549,6 +29997,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31806,19 +30255,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -21.203502 58.467453 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "dd211bb2-0888-455f-8518-d7f1aafeeba1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -31831,6 +30267,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31981,19 +30418,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 112.507042 122.853829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8ec3ff86-26b4-4940-b797-697a2e9da6d9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -32006,6 +30430,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -32263,19 +30688,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 65.44 295.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1d09de00-10c5-40be-8774-dfd4bea59b61")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -32288,6 +30700,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -32436,19 +30849,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 44 170 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "212b38e8-febb-4f23-8cf1-68022e6c36fd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -32461,6 +30861,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -32718,19 +31119,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 392.410853 47.853829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4822e1fb-6730-4774-a9d2-2cd6ef231a4c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -32743,6 +31131,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33000,19 +31389,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 189.53 -27.47 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7a5a8694-1188-4921-ae0d-c95ca4c4f4ac")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -33025,6 +31401,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33173,19 +31550,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e770751f-b15c-4339-8154-edbb2cf288a2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -33198,6 +31562,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33455,19 +31820,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 166.53 99.53 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9d12b734-4762-4c54-aff9-cfc5149ef289")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -33480,6 +31832,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33628,19 +31981,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/walsin-technology-corporation/WR04X3300FTL/13239224"
-			(at 189 67 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "065366d1-b548-4f6c-ba63-8cb9b84cb932")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "R_*")
 		(property "IPN" "R-021"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -33653,6 +31993,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "R_*")
 		(path "/d1fb91cb-aa8f-476b-b162-c522a118a7bb")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -33801,19 +32142,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 307.653201 2.064573 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "300be3d3-0387-4e82-a8c3-b20b4654ff76")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -33826,6 +32154,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33976,19 +32305,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 110.774991 -98.279455 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b8ebb112-f5fc-4679-b96f-ac4a09614f07")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -34001,6 +32317,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34258,19 +32575,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 232 245.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d34994c7-a524-457d-998a-b105746c9b95")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -34283,6 +32587,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34431,19 +32736,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 222.807387 255.637905 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b525a04f-f303-442e-9779-3b7837065efd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -34456,6 +32748,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34606,19 +32899,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -37.155407 102.934131 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "745ebce7-0b3b-44de-998c-9458e447c00a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 330)
 			(layer "F.Fab")
@@ -34631,6 +32911,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34781,19 +33062,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 393.196141 45.143412 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3cb56657-3109-476c-9f99-ed3ea7646a30")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -34806,6 +33074,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34956,19 +33225,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 281.387151 101.129511 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4278960a-0a4d-466c-8a64-72be604dcc63")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -34981,6 +33237,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35238,19 +33495,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "68fbdfe6-3def-4d9a-ab35-9138e11083d6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -35263,6 +33507,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35520,19 +33765,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 418.410853 144.88715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "44253aee-c440-459c-afa2-ebc7a68c4a24")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -35545,6 +33777,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35802,19 +34035,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 179.11285 335.822395 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "eebe725a-0261-4c47-b193-3e358eb2fafd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -35827,6 +34047,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36084,19 +34305,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -31 95 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d2c0d9da-5e47-40a2-a66e-113d3d4fff4f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -36109,6 +34317,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36366,19 +34575,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fa965f70-b48d-4eba-84e6-aeac2a7b7da7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -36391,6 +34587,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36539,19 +34736,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -8 222 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e03def2a-1b5d-4000-96ac-a14f212d3da3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -36564,6 +34748,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36821,19 +35006,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 264.53 -102.47 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2ff73553-71de-446a-89c7-b3ad74295cab")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -36846,6 +35018,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36994,19 +35167,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -43.138396 55.147572 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bfffccfb-ec0e-431d-89db-21de6343c2ab")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -37019,6 +35179,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37169,19 +35330,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 350.174261 -44.038669 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fb676679-25ef-4578-8d83-fa4c084568d1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -37194,6 +35342,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37344,19 +35493,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 153.595423 3.456175 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d04a4502-63db-41fd-b5ee-bfdc9254f3c7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -37369,6 +35505,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37520,19 +35657,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "503054e0-b751-4da6-b497-4154f043873e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -37545,6 +35669,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/7234c3d9-e5b7-4663-9b3e-a7e3763db68c")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -37802,19 +35927,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 84.725009 111.327549 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "70a17a3c-27b7-4af1-be44-2d4b2564653d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -37827,6 +35939,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38084,19 +36197,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 197.225009 176.279454 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cc7a4cd9-dc4f-4fa8-be5c-efa4f55d6724")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -38109,6 +36209,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38366,19 +36467,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 87.589148 -69.88715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "afacf839-44ff-4319-b4f6-b8bc819eb3ad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -38391,6 +36479,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38648,19 +36737,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 68.224365 4.883204 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "11b31668-89b0-4a8b-92a1-b632c556fe8a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -38673,6 +36749,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38823,19 +36900,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 139.29233 217.176733 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a0814fc0-3dc8-478d-843c-00cfa569e396")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -38848,6 +36912,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38998,19 +37063,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 41.492959 -1.853829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "981d6e80-b295-4b24-9914-8e3b296fab6c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -39023,6 +37075,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39280,19 +37333,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 119.53 -23.47 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0d8997d2-a8cb-4be5-b1ca-29aa3a570e9a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -39305,6 +37345,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39453,19 +37494,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 127.88715 42.081416 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4c73eda9-677c-41d9-a575-5376b69451ee")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -39478,6 +37506,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39735,19 +37764,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 82 245.06 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d566293c-43e2-4deb-a59b-e7aaa23fe5b7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -39760,6 +37776,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39908,19 +37925,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 30.815399 -25.504637 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "08fd943b-105d-47ff-8efe-2c2c088d6147")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -39933,6 +37937,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40083,19 +38088,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -86.88715 81.918584 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6ccd72c9-3758-4c77-ab21-376e0d807213")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -40108,6 +38100,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40465,19 +38458,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -50.671717 146.099477 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f60adc83-1fc5-42af-afcb-2b6097932df6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -40490,6 +38470,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40640,19 +38621,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 166.648366 -23.643437 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "aec52bde-b728-4e62-ac34-340350aeb4be")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -40665,6 +38633,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40815,19 +38784,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 320.410853 220.853829 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "362b26cd-5e86-41da-964e-4bc3067c357b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -40840,6 +38796,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41097,19 +39054,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 179.601896 180.624183 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "429bd0c3-bd12-442c-b250-48135def7e62")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -41122,6 +39066,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41372,19 +39317,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 127.916008 103.274991 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ae5bdc95-d2cf-4804-909e-70e937e7c04f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -41397,6 +39329,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41654,19 +39587,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 202.88715 -87.822395 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1c9740b6-74a3-4c10-b5c7-fdf2f765891d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -41679,6 +39599,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41936,19 +39857,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 204.148366 -88.595342 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4c886166-d24e-4f9e-bd64-0ea0eba2cfba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -41961,6 +39869,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -42111,19 +40020,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9a0f853c-c65c-4444-88f2-bd4a6da748ba")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -42136,6 +40032,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -42392,19 +40289,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 153 -83 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d21db33a-20c3-4637-8d8d-0577c1a773ed")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -42417,6 +40301,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/f76a82b3-8c05-4158-a3d1-8dd43141b7d7")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -42565,19 +40450,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "88e954e3-4f92-4060-85d1-7b5fdc8d80ab")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -42590,6 +40462,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -42738,19 +40611,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 195.886225 174.094965 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "25342b45-198b-47c2-93cd-796f35536501")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -42763,6 +40623,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -42913,19 +40774,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 319.553801 218.124183 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fdc37016-fb2c-46bd-991e-f19fed58a5d5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 210)
 			(layer "F.Fab")
@@ -42938,6 +40786,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43088,19 +40937,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 395.207582 33.961331 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1647f44a-d19c-4c92-8962-3fe1257d5569")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -43113,6 +40949,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43263,19 +41100,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 121.615045 -49.643437 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c2ff4158-72c4-4071-a069-9fd641131c23")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -43288,6 +41112,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43438,19 +41263,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 241.53 24.53 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "26b948a1-e76e-48a4-b383-c897c1d57a40")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -43463,6 +41275,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43611,19 +41424,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 84.115045 15.308468 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "37f1eee0-bb53-4a4d-a5b0-ce57f2efe802")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -43636,6 +41436,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43786,19 +41587,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 52.272459 -39.583475 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2490a132-ae5f-4424-86bc-e21be693d809")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -43811,6 +41599,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -44061,19 +41850,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 83.386227 109.143059 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "548f139b-8693-4fe1-98d5-6a76244ce7a7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 240)
 			(layer "F.Fab")
@@ -44086,6 +41862,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -44236,19 +42013,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 138.507042 219.88715 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ad30a979-255e-4d88-8953-742703d23fea")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -44261,6 +42025,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -44512,19 +42277,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8f20f9a8-f52a-482c-a8ad-d3a8b29cff2a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Supplier" "https://www.aliexpress.com/item/1005005253671396.html"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1d32ffb6-12a0-4753-9750-57472c8124d2")
 			(effects
 				(font
 					(size 1 1)
@@ -45009,19 +42761,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 82.853829 16.081416 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "62f533a1-a58a-4b55-b2b1-ffd81fe5c91b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -45034,6 +42773,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -45391,19 +43131,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 316.53 -50.47 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cfb3e674-3f62-4e7e-b1a0-0c5fe322fdaa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -45416,6 +43143,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -45564,19 +43292,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 120.353829 -48.87049 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cc06c111-c47a-4cdb-a86e-5d0646894830")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -45589,6 +43304,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -45846,19 +43562,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 113.29233 120.143412 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d2d6479d-5aa7-499e-b4f1-b102e73b230d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 150)
 			(layer "F.Fab")
@@ -45871,6 +43574,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -46021,19 +43725,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -88.171717 81.147572 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "829606a0-80ff-4b31-833b-b2030c0ecf4b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -46046,6 +43737,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -46196,19 +43888,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at -11.88715 211.822395 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ddb43ec0-900f-4d16-b541-b22b85af7907")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -46221,6 +43900,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -46588,19 +44268,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 282.707583 98.913235 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "56dbdad1-2a62-4aca-8c21-ae06faa4b011")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 120)
 			(layer "F.Fab")
@@ -46613,6 +44280,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -46763,19 +44431,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 73.274991 -33.327549 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "47b9f282-5b9e-4828-98fe-edd736b671f7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -46788,6 +44443,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -47045,19 +44701,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 38.44 98.56 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f4e504c4-cfb0-4526-852b-e3ba06fd395f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -47070,6 +44713,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -47218,19 +44862,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at 74.536207 -34.100497 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f79364da-600e-4a45-b497-3ef4b77ee8e7")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 60)
 			(layer "F.Fab")
@@ -47243,6 +44874,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -47393,19 +45025,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
-			(at -5.638396 120.099477 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "15916bd6-bd6d-4dfc-a3bb-de4d02f69f1e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "C_*")
 		(property "IPN" "C-017"
 			(at 0 0 300)
 			(layer "F.Fab")
@@ -47418,6 +45037,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "C_*")
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -47568,19 +45188,6 @@
 				)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
-			(at 30.083993 -25.27499 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8a88b989-b24a-4257-adf5-1ef0f4abaae2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(property "IPN" "D-006"
 			(at 0 0 30)
 			(layer "F.Fab")
@@ -47593,6 +45200,7 @@
 				)
 			)
 		)
+		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -48193,21 +45801,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "b35a480e-9d50-4ac1-9ea2-cfe7432cbce0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
 		(property "IPN" "J-014"
 			(at 0 0 0)
 			(unlocked yes)
@@ -48222,6 +45815,7 @@
 				(justify mirror)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/ec559da2-51f4-4bc5-b638-1901d733a1a4")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -48721,15 +46315,15 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832"
-			(at 0 0 180)
+		(property "IPN" "J-013"
+			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "71a855e9-1d1b-4ba6-82e2-6ba3e96d6d77")
+			(uuid "e5862bea-991c-593c-b459-49f0ce64fc7f")
 			(effects
 				(font
-					(size 1 1)
+					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 				(justify mirror)
@@ -49770,21 +47364,6 @@
 				(justify mirror)
 			)
 		)
-		(property "Supplier" "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832"
-			(at 0 0 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(hide yes)
-			(uuid "63a10de9-195b-4755-8f8e-6729c2f786e8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property ki_fp_filters "Connector*:*_1x??_*")
 		(property "IPN" "J-013"
 			(at 0 0 0)
 			(unlocked yes)
@@ -49799,6 +47378,7 @@
 				(justify mirror)
 			)
 		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/2cd7171f-fd8d-44e8-ba84-6d1c0261031d")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -120063,6 +117643,19 @@
 		(layer "Edge.Cuts")
 		(uuid "90a9e2f9-34cd-4c23-9035-c6bee46881a8")
 	)
+	(gr_text "VOL"
+		(at 60.3 29.6 0)
+		(layer "F.SilkS" knockout)
+		(uuid "ff5b430c-3c8c-49cf-bea2-a6392373edc2")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "MODE"
 		(at 91.95 51.1 0)
 		(layer "F.SilkS" knockout)
@@ -120089,19 +117682,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "VOL"
-		(at 60.3 29.6 0)
-		(layer "F.SilkS" knockout)
-		(uuid "ff5b430c-3c8c-49cf-bea2-a6392373edc2")
-		(effects
-			(font
-				(size 1.5 1.5)
-				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "GAIN"
 		(at 134.1 29.6 0)
 		(layer "F.SilkS" knockout)
@@ -120110,19 +117690,6 @@
 			(font
 				(size 1.5 1.5)
 				(thickness 0.3)
-				(bold yes)
-			)
-			(justify left bottom)
-		)
-	)
-	(gr_text "A"
-		(at 31.05 112.1 0)
-		(layer "F.SilkS" knockout)
-		(uuid "9ea65a0c-0af0-4584-b2e0-7d0211f0c17a")
-		(effects
-			(font
-				(size 2 2)
-				(thickness 0.5)
 				(bold yes)
 			)
 			(justify left bottom)
@@ -120141,10 +117708,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "B"
-		(at 106.05 112.1 0)
+	(gr_text "A"
+		(at 31.05 112.1 0)
 		(layer "F.SilkS" knockout)
-		(uuid "c79411fd-709d-4624-a48c-b5ff876a61d2")
+		(uuid "9ea65a0c-0af0-4584-b2e0-7d0211f0c17a")
 		(effects
 			(font
 				(size 2 2)
@@ -120167,10 +117734,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "C"
-		(at 181.05 112.1 0)
+	(gr_text "B"
+		(at 106.05 112.1 0)
 		(layer "F.SilkS" knockout)
-		(uuid "63183b29-2dd3-411c-ae05-fd4222ccac37")
+		(uuid "c79411fd-709d-4624-a48c-b5ff876a61d2")
 		(effects
 			(font
 				(size 2 2)
@@ -120184,6 +117751,19 @@
 		(at 181.05 60.1 0)
 		(layer "F.SilkS" knockout)
 		(uuid "be88ca88-8b27-4748-89a1-b4a4fb64e754")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "C"
+		(at 181.05 112.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "63183b29-2dd3-411c-ae05-fd4222ccac37")
 		(effects
 			(font
 				(size 2 2)

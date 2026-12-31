@@ -634,8 +634,8 @@
           },
           {
             "group_by": false,
-            "label": "Supplier",
-            "name": "Supplier",
+            "label": "IPN",
+            "name": "IPN",
             "show": true
           },
           {
@@ -700,8 +700,8 @@
         },
         {
           "group_by": false,
-          "label": "Supplier",
-          "name": "Supplier",
+          "label": "IPN",
+          "name": "IPN",
           "show": true
         },
         {
@@ -833,7 +833,7 @@
     ]
   ],
   "text_variables": {
-    "GIT_HASH": "unknown",
+    "GIT_HASH": "34b59b9",
     "REVISION": "dev"
   },
   "tuning_profiles": {
