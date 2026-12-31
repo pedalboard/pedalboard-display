@@ -9,8 +9,8 @@ test: ## Run ERC and DRC checks
 	kicad-cli sch erc \
 		--define-var GIT_HASH=$(GIT_HASH) \
 		--output out/erc.rpt \
-		--severity-error \
 		--severity-warning \
+		--severity-error \
 		--exit-code-violations \
 		$(PROJECT_NAME).kicad_sch
 	kicad-cli pcb drc \
@@ -76,14 +76,14 @@ pos: ## export Position file
 pnp: ## Generate OpenPnP board XML + ensure parts
 	kicad-cli pcb export pos --format csv --side both --units mm \
 		--smd-only --exclude-dnp $(PROJECT_NAME).kicad_pcb
-	openpnp-tools generate -o pnp -n $(PROJECT_NAME) $(PROJECT_NAME).csv
-	openpnp-tools ensure-parts pnp/$(PROJECT_NAME).board.xml
+	mise exec -- openpnp-tools generate -o pnp -n $(PROJECT_NAME) $(PROJECT_NAME).csv
+	mise exec -- openpnp-tools ensure-parts pnp/$(PROJECT_NAME).board.xml
 
 feeders: ## Assign parts to feeder slots
-	openpnp-tools assign pnp/feeders.csv
+	mise exec -- openpnp-tools assign pnp/feeders.csv
 
 feeder-map: ## Generate interactive feeder map
-	openpnp-tools map -o pnp/feeder-map.html pnp/$(PROJECT_NAME).job.xml
+	mise exec -- openpnp-tools map -o pnp/feeder-map.html pnp/$(PROJECT_NAME).job.xml
 
 clean:
 	rm -rf out

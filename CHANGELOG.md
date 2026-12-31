@@ -12,5 +12,7 @@
 - Keep copper 0.3 mm away from the board edge
 - Labels for buttons, encoders and single LEDs, same names as on the main board
 - Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
+- The build generates the files for assembly quotes (positions, parts list, assembly drawings)
+- Solder paste layers are in the zip files for the board makers
 
 ## 1.0.0 - Initial Version - 2024-19-16
