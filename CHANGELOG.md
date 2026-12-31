@@ -10,5 +10,6 @@
 - Upgrade to KiCad 10, footprints updated from the library
 - Cutout for the center screw post of the Hammond 1590DD at the middle button
 - Keep copper 0.3 mm away from the board edge
+- Labels for buttons, encoders and single LEDs, same names as on the main board
 
 ## 1.0.0 - Initial Version - 2024-19-16
