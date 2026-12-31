@@ -320,6 +320,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "befed121-fc23-5553-b955-1a08e8c99132")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -483,6 +495,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b67cf246-f4e2-5205-8292-94c8e6a21271")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -644,6 +668,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "623b1a74-06d0-5c06-b7dd-8c9620e290d0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -914,6 +950,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff77a807-d0e8-542f-aa4f-ced148849712")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -1184,6 +1232,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "daef7d14-514f-5db0-a28e-0586e222b389")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -1454,6 +1514,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "103f1233-679c-54ad-9da6-ffd9c9215697")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -1824,6 +1896,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7cd747c-1887-5f09-9bb4-59f328656597")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2094,6 +2178,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99a403e0-c27f-50a4-a26a-9af20e5c3c44")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2255,6 +2351,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb9543cb-a5c3-500d-a02f-4c3eca8d452b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2418,6 +2526,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c89489d9-a1c4-5da5-9288-7759f6963c03")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2688,6 +2808,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf20c4f2-c509-51b9-91cd-8dca21d61260")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -2851,6 +2983,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f950a5b1-9d7f-5986-a46d-ad11e53d1c16")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3121,6 +3265,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b19cb01d-7a15-5a73-922b-fda72ac30101")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3284,6 +3440,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73699871-45a8-5723-af2d-acd4309d9f80")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3445,6 +3613,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37c5b9a8-36b9-57b4-b05b-406a2f417260")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3715,6 +3895,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9181285-7566-5871-a481-3f2b5fe46668")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -3985,6 +4177,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25f19233-0748-559a-9fc3-4f2e75d4a9ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -4255,6 +4459,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14ab8372-ecc3-5a3b-80b2-145902ad09e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -4525,6 +4741,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f7ac584-2b9c-5897-b6f9-5c46ccc88da4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -4795,6 +5023,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "944d214b-0308-5077-b569-c550c5f3fe90")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5065,6 +5305,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e48f103c-dc18-5150-b95c-39aeaf0767f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5335,6 +5587,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "082f714e-d360-537c-8682-ed203d9ab3d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5496,6 +5760,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d01b7c64-d574-5969-bd41-855e81317620")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5766,6 +6042,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9d6ff65-899c-5972-9f40-5f66e3ee9cbe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -5929,6 +6217,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2871205a-6201-5ebd-a0ca-00e1f609b883")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6199,6 +6499,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00cee1f4-cb8e-5f8c-ba2a-1c928a140557")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6362,6 +6674,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2160a76-62ac-5b35-8161-a1a57c43e8fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6632,6 +6956,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12ea93be-d8df-5719-9620-c9453fb163e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -6902,6 +7238,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3450e297-3aa4-5ea4-b51a-6497453fc736")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7172,6 +7520,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7ad679d-0d91-53f1-8fcb-3b073b40b195")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7335,6 +7695,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31cc5272-206b-58d5-bbed-57e7f5a55711")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7605,6 +7977,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9578e46a-82ea-54e8-9b5f-dd5f6dc46892")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -7875,6 +8259,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bd858e77-b238-5eb3-a9cf-16fbfc2ba6e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -8145,6 +8541,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d92eb375-243d-58f4-ae2b-060e6c024d3a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -8308,6 +8716,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "606d393d-6de3-576c-921e-01dce18f220f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -8794,6 +9214,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "714c4eeb-ba7d-5857-9e9b-ddbc1be2d112")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -9064,6 +9496,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b67ea83-b2d9-52b4-bfee-3bdda899a14d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -9444,6 +9888,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e41c3768-3a81-5d95-931e-c083eb5646a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -9605,6 +10061,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7db26300-d398-5818-a7b2-a2f1b6f94c35")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -9875,6 +10343,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4356e402-8dc9-5719-b2ac-859e17df45fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10145,6 +10625,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c0b79b4-c587-5340-a19b-6ab2c5f87d5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10308,6 +10800,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f435161-9157-5193-810e-f9d393a8438f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10471,6 +10975,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2564cae2-2666-58b3-bfcf-021724bbbbcf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10741,6 +11257,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "18a7ddd8-7407-53e6-9b22-14dfd1c8481b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -10904,6 +11432,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3ae773e-a7e0-5491-8780-50a6ec4251d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11067,6 +11607,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfcc23af-c343-5d92-a483-04d8999f6f74")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11337,6 +11889,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bcab328-e068-51ea-a94c-b2b0a9374248")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11607,6 +12171,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f2cdebee-78dd-593e-a542-407b555dd2ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11768,6 +12344,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "340bed91-a39d-5d8b-961f-2f9a90f05ffa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -11929,6 +12517,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b409594-78b2-5503-a67c-0e0483a94fb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -12199,6 +12799,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29a06ece-0648-563a-855d-06e8f9fde521")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -12469,6 +13081,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "feb56e5b-d563-5e4c-92e1-b7ecd621be42")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -12739,6 +13363,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc0cc5b1-69ab-512d-ace3-7bb84776123a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13009,6 +13645,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "038f98c0-42f3-5a9a-9233-f6602266da3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13279,6 +13927,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58cad5e1-5efc-5e56-a63e-4fc3bdba9589")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13440,6 +14100,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1fe8e2a-d338-5d12-90e3-bf2d194b09d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13601,6 +14273,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b6507558-489c-533c-906c-17c96b9204bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -13764,6 +14448,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb1feb2c-288a-58d5-8327-cb333c76c525")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14034,6 +14730,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f955212-e0bf-5220-b165-cf87e1fdbfdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14197,6 +14905,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b5bb83d-f07f-51be-a980-e23a0f1367e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14360,6 +15080,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58e2c3de-0b0a-501c-9aff-47648b72366d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14630,6 +15362,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "943589fe-7b07-5ee7-a8f8-81ff7784a861")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -14793,6 +15537,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d13cfa2-353b-5f79-9737-ab2501ff160b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15062,6 +15818,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "366ae12e-02ac-5ae4-8196-3ade7241c6f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/37ab7d37-debe-4d7f-80c9-610703bb4b63")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -15223,6 +15991,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "048226ba-4222-5c5d-a433-89ec97f59714")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15386,6 +16166,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd9ff5e8-4dbb-59cc-94a8-f6cafc37139b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15656,6 +16448,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39782dde-8672-53bb-8ca3-ec5524d01704")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -15926,6 +16730,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21c51473-c033-55e4-85b4-2a3caf557959")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -16083,6 +16899,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eaa5b8df-1e71-4554-8432-d4b77acd2b15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "DS-001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5c356f9-a2e3-5148-ac75-bfba81811a41")
 			(effects
 				(font
 					(size 1 1)
@@ -16567,6 +17396,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c173233-9a9d-50db-8b9e-e3ce1b7cd6f7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -16837,6 +17678,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a55cc666-df51-54c1-8afd-c27fc2efe847")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -17107,6 +17960,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd814612-57a6-58e0-bee2-64e447cdbc23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -17377,6 +18242,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a961bfb-82e3-592f-8b66-f21ad1285f12")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -17647,6 +18524,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c013db89-83a4-5b82-bbd3-2b690f027fde")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -17810,6 +18699,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5e684421-7367-5dfb-a902-3a0fa7e91a3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -18188,6 +19089,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11e8d647-d0db-5a57-9935-55638821dadb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -18458,6 +19371,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "986af1e2-c77c-5aa9-9a6e-c5a22c898cc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/e65fc733-c89b-4270-a559-a00afe5a7a13")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -18728,6 +19653,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25156f27-3e07-588e-b540-05654dd2a538")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -18891,6 +19828,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bb5852a3-9a97-5bb2-bfcd-703b949d6478")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19052,6 +20001,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "902b3108-fbfb-593a-bc15-7cd8ab61507d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19215,6 +20176,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae0c71a4-d906-5e78-b766-1fa3947b14ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19378,6 +20351,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5588de98-cf40-5cba-a37b-d244d3d0f1cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19541,6 +20526,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c937fdc2-c1ad-5c6e-ac2d-f66143adb767")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19702,6 +20699,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e2d0ffb-07dc-5c82-a1ba-7de9e1ea4aee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -19972,6 +20981,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e72fb48b-6080-5865-ac2b-243908e22712")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20343,6 +21364,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7886e79-2f3d-5989-a13e-3d83b008653b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20504,6 +21537,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0956c227-e4dc-5977-bf9e-646eab70ffa9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -20884,6 +21929,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a69b93e-1e66-5c0a-928f-9c00cf2b69ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -21047,6 +22104,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1d9b2e9-1132-54e3-8808-2922e0d5935d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -21210,6 +22279,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53ee343d-8b88-5486-9198-4dc872a3e574")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -21480,6 +22561,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45214e51-1909-542c-ad29-4e9b84b54176")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -21858,6 +22951,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3278a474-be59-5c0d-b6d0-bb9712727ca1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22128,6 +23233,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ad84a2f-b857-514e-874d-39e0ceaeea78")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22291,6 +23408,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71b487fe-b4b2-5c4b-b4c7-8f7d08c628d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22452,6 +23581,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3487f888-364a-573d-a53a-e95044d47d62")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22822,6 +23963,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ae3497c-7dd8-5600-ba1a-1e12fd3335d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -22985,6 +24138,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "71ef7a18-e5d1-5273-bac1-d837996b41f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23146,6 +24311,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61b32fce-d292-5298-99b5-16c67d3da5c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23416,6 +24593,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc0ccc14-4c67-5cc2-bd9b-14a5a826fda1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23579,6 +24768,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4eb41f58-6398-5345-b747-64c338d4277f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23740,6 +24941,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3ed3bc2-eaa1-5df2-8f7b-35a114872d97")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -23903,6 +25116,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40c1a15a-02e0-5162-8c63-1509d286037c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24173,6 +25398,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c729564c-9541-5e2a-9b57-5879b2b74de1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24334,6 +25571,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25a7e6fe-c332-5297-9b0e-368dd0099e84")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24497,6 +25746,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "76d73e75-472b-5a15-a130-559cb0d63635")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24658,6 +25919,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5d057bc-98eb-5567-a790-531b4d284968")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24821,6 +26094,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b7fb05b-0451-5c18-a1dc-5a9f2e42df62")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -24984,6 +26269,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82f28c9d-5f1d-50d5-9f99-8b97bffdc786")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25254,6 +26551,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a72debed-b4f3-548f-94ff-1edbea8adfb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25524,6 +26833,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52d7df61-f427-5782-b7b2-c15768fef377")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25687,6 +27008,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "93e9ab29-d904-5ad1-9ec3-0ea565b40bde")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -25948,6 +27281,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5ea96d6a-8441-59bb-ba20-bc02a0a2d9c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26218,6 +27563,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a24252a-c8ee-5642-bed8-f5fdefec23ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26381,6 +27738,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "812225dd-d71c-5c11-b3b8-c365000a3b66")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26651,6 +28020,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a4b1be1-3169-5dfa-9454-a25e8d59fdf7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -26921,6 +28302,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c901b55-f59a-5b39-b303-e41b57ce0b64")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -27191,6 +28584,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c51d7b1-17ca-5d18-8c72-9e1de0ce55d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/5de16ab3-a918-44c6-8d06-b1c045e5a80f")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -27461,6 +28866,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b51eb8ff-651c-5ff4-9979-2dc736505812")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -27624,6 +29041,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "81ac6f6e-31f9-5efb-89bb-fdaedc204ede")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/c80cb5bd-1fec-412a-880d-08a0b19acd6a")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -27894,6 +29323,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b289a44a-8f11-5860-81f8-205db6880d27")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28164,6 +29605,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a2c9a69-258d-5864-be82-f7991b51e1cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28434,6 +29887,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28f18a36-c7a7-5339-8cf2-687256220fec")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28704,6 +30169,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c60cb269-3349-5b7e-9e6a-d09a3ef9ab1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -28974,6 +30451,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d33a36d2-31e8-5bc8-ae3c-b3fb1766889e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -29135,6 +30624,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6e12a3d-b454-52bd-b544-b1a38ba91319")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -29298,6 +30799,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6dc8a3ec-d668-5cd4-a2e9-50c9ef702155")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -29460,6 +30973,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a7a3ee7b-9f6d-5688-8080-ec4b147825ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2331e5d3-3cd3-4a55-af6b-dbc1c0e6bb8d")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -29730,6 +31255,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57d61122-ea1b-5367-b7cf-4448e2b1b7c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30000,6 +31537,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32d9337b-33ac-56b0-ac75-34be8e46cc86")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30270,6 +31819,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b17fd312-7188-5177-a03e-062a3a100f1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30433,6 +31994,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c514fe0-472b-599e-a7fc-211c1533cb10")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30703,6 +32276,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b561bd3c-1301-5326-8f38-a5a27fea5bed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -30864,6 +32449,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7eb1cba1-f5b1-5696-847c-2d3a9e19f902")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31134,6 +32731,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f7947588-0820-5ffe-9b3a-cb87a18857ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31404,6 +33013,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3cf319f-7bae-58a2-901d-f4f713afb126")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31565,6 +33186,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7e50022-5faa-5dd7-bbb5-560f90cab457")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31835,6 +33468,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "554768d1-01c7-5c25-861d-52811faee206")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -31996,6 +33641,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "IPN" "R-021"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f63c8de6-b634-5de6-87d0-8f4a3358d33a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/d1fb91cb-aa8f-476b-b162-c522a118a7bb")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -32157,6 +33814,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c11ab39-4dd3-5d8c-8ca7-150dd00bce13")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -32320,6 +33989,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4cc82032-75e3-59b9-a842-649c0fad6af6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -32590,6 +34271,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68ea20f1-6d71-58fc-851e-49e3480e58d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -32751,6 +34444,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "693b7fc4-771e-5201-9ada-4d22fb93be3f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -32914,6 +34619,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 330)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16e9fa71-2e74-51ea-9c5e-671ac1bd8fc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/50a140fd-77cf-4c7d-87a7-a8e9211eaaa8")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33077,6 +34794,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fb7c69e0-703d-5104-8cbc-ee8bb1ebe1f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33240,6 +34969,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3c2d0ba-4594-5a0f-b777-1fb102e6bbc6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/813bfd09-0fc7-4824-9a44-a086dfa8fdc7")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33510,6 +35251,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37f923e5-5db7-5233-b3de-d396d677f18e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -33780,6 +35533,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "232383f0-fac7-5461-b06c-91ec62d23914")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34050,6 +35815,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa5f5d5a-c59c-565f-a7b1-d23f31479962")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34320,6 +36097,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aaf63d78-a780-594f-a099-fd553ba2dfbb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34590,6 +36379,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "103d1410-01dd-5eb8-aaaa-bffd8cb529b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -34751,6 +36552,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c8f6376f-2747-5c83-8564-c67837fc2f60")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/84a781bf-4dc3-480a-8a7c-028b2659015e")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35021,6 +36834,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99f7ff8a-cbf9-5931-8185-3bd916efb1ed")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35182,6 +37007,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b189844-9746-51c6-bba7-06c89f682cbe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35345,6 +37182,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60140310-4ad4-598f-a7eb-fbe90a3a3589")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35508,6 +37357,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f352b506-5d52-5105-8886-cbef2aaeefac")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -35672,6 +37533,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0664d118-ff0e-562e-b620-c7be006355e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/7234c3d9-e5b7-4663-9b3e-a7e3763db68c")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -35942,6 +37815,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4df24da6-bc22-5be2-9adf-e753161c0eaf")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36212,6 +38097,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44dea46b-7e52-5eff-956d-cb03c7622ed3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/96103b4e-106e-4f87-9c80-bf726dad36be")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36482,6 +38379,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23a84122-d8a0-5783-a7bd-27913dae4f1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36752,6 +38661,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8924c127-c1ee-5867-9787-c29547abd299")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -36915,6 +38836,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "913b428e-5b57-52c8-b3f4-df9c43292730")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37078,6 +39011,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0413079-107d-54a0-a5fd-0bcde0d0705d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37348,6 +39293,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "019bdf19-fe9a-5f9a-bd8d-b820372c49b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37509,6 +39466,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8555efb2-183b-51e0-85f4-c09ee590369b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37779,6 +39748,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5a9f9fd-6146-5cee-a32d-39ed1ef1f2a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/b416d709-2d23-4e00-9aa8-2d1ab6c0f8c2")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -37940,6 +39921,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64380504-ba18-5d36-96da-883894ba7b4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38103,6 +40096,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6813e00-2da7-5dbe-895d-4c2d36d5c351")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38473,6 +40478,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e10323d4-ab21-5072-907e-9de30d0611fa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38636,6 +40653,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6844afb-ac54-5fad-a753-78620a17b850")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -38799,6 +40828,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0ad1b6d-6ea7-5523-b9a5-8a90a8e87aa7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39069,6 +41110,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b280640e-8a26-592f-95ff-cb221c461270")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39332,6 +41385,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c73df1c-8e66-509e-ba52-ee6f6619a983")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/33c1e378-6622-43cb-b811-4e19bca3035b")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39602,6 +41667,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b2fed4f-a542-50fa-830c-b2775be7ce61")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -39872,6 +41949,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73474cdc-828a-502a-95d7-6cc099210d7a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40035,6 +42124,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e8014a5-03fe-5257-8f16-3a94ddbc893f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/921cd85d-280a-4309-8e2e-9bde9969fcd0")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40304,6 +42405,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc412e80-8f13-51fb-bc34-f7e1f1e7dc9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/f76a82b3-8c05-4158-a3d1-8dd43141b7d7")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -40465,6 +42578,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ea379485-b0ac-577a-82ef-9d3f3bbe1aa5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/c540d291-3362-4839-8d86-1dc77d0993ff")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40626,6 +42751,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "da00330b-bf29-5745-97bc-79dc3abe7609")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/03a1be90-6662-4c1b-aea8-af89ab9fe3ff/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring GAIN/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40789,6 +42926,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 210)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5bbb8982-0afa-53bc-9434-fb11e57ea391")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c00f76d2-ee00-4ab6-af0a-f31a76675e6f/f1acd66f-c119-4e62-979e-486975143263")
 		(sheetname "/Led Ring F/")
 		(sheetfile "led_ring.kicad_sch")
@@ -40952,6 +43101,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aaa3be7c-eccc-5231-b3b8-489c4ade4e7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41115,6 +43276,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "269660e1-579c-5929-a55e-f72fa79cf511")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41278,6 +43451,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "921e9f85-66b9-533d-bf3c-7e842c2e228d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41439,6 +43624,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a8f85f2-ebab-5922-b0dd-a7ec6474c2c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41602,6 +43799,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2f07835-cc52-5bdd-8818-57d83ab97fa0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/0829ff13-017f-4514-86ce-cad57b9f05f9")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -41865,6 +44074,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 240)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "523d6eb7-c3c4-52a6-bfe4-37911e2841b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/0e61aa9b-e09c-4723-9310-13701fbb0516")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -42028,6 +44249,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83f193d0-26d3-5d88-9088-e2c34d559b9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/1ebd01f4-40b9-49a9-a3e2-066721ebabcb")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -42292,6 +44525,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "1d32ffb6-12a0-4753-9750-57472c8124d2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "IPN" "DS-001"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44932fd0-e863-53fb-9c2b-2a9869d0e7cc")
 			(effects
 				(font
 					(size 1 1)
@@ -42776,6 +45022,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "600ea6f1-2b82-583d-82c8-fbfa9a2cb366")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43146,6 +45404,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1bc46805-546c-595f-b5ca-395a40b30c77")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/68fd87e3-d9b5-4fa6-8a8f-95b033f5371e")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43307,6 +45577,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4b1d6229-ddfa-514c-960f-4f376c83b30b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43577,6 +45859,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 150)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e88e46b7-8a2e-5626-b685-136289819f36")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/9f368d8b-0a33-48ea-87fd-73a39b4ae17d/29b28bef-647b-4e50-99e9-9711c7f1f241")
 		(sheetname "/Led Ring D/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43740,6 +46034,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4ea47e9-2d04-5ba7-9a93-2fffa65f4311")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/c644a370-7604-41fa-a06f-3d12156bb3c9/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring A/")
 		(sheetfile "led_ring.kicad_sch")
@@ -43903,6 +46209,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4df5331f-7a92-51af-90cf-a3998eaed69f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/60bcd1af-a60a-4f55-975b-2d52ed6bc101/2f4f2f46-b97c-4990-afef-b8df9dd4955f")
 		(sheetname "/Led Ring C/")
 		(sheetfile "led_ring.kicad_sch")
@@ -44283,6 +46601,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 120)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a25fd73-ddfd-5e1e-a227-f4a39d9db5ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a611c427-264b-4cbb-a141-70a2759b7fda/6af91d45-fed6-4228-8ae0-4c45b53551cc")
 		(sheetname "/Led Ring B/")
 		(sheetfile "led_ring.kicad_sch")
@@ -44446,6 +46776,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d33d1486-b978-5279-bbb9-9005c0ef56da")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/e4006925-9ed2-475f-b4f6-3ec88739cb0e")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -44716,6 +47058,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17435f79-0f07-5638-9075-5b9182d3ef51")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/edf8cb91-f8e6-448c-8a08-ef47a5449b99")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -44877,6 +47231,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 60)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50beb379-615c-508a-ac61-5415ca7fd835")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/029e395c-1fc1-4b67-9758-83e93694a128")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -45040,6 +47406,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "IPN" "C-017"
+			(at 0 0 300)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f5c46056-e335-5a42-8c33-4b65c0fa8f58")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8686615e-b239-440c-93c8-70026f9bbbfb/ddf41873-2460-4c9c-9cd3-512ea643caed")
 		(sheetname "/Led Ring E/")
 		(sheetfile "led_ring.kicad_sch")
@@ -45203,6 +47581,18 @@
 			)
 		)
 		(property ki_fp_filters "LED*SK6812*PLCC*1.5x1.5mm")
+		(property "IPN" "D-006"
+			(at 0 0 30)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a63e906e-4da7-5bef-8b8f-5ceab1ff57d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b1e2b4f6-0ba7-451d-b62b-4dbc4f5ed3b2/7c3488fa-5d25-4787-8c90-ebfc8692ec2b")
 		(sheetname "/Led Ring VOL/")
 		(sheetfile "led_ring.kicad_sch")
@@ -45818,6 +48208,20 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "IPN" "J-014"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cbf69dba-65e4-5564-80a9-e5bd5a4b456c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/ec559da2-51f4-4bc5-b638-1901d733a1a4")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")
@@ -47381,6 +49785,20 @@
 			)
 		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
+		(property "IPN" "J-013"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "94037ead-293e-508a-a792-5e0dacf57d8b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2cd7171f-fd8d-44e8-ba84-6d1c0261031d")
 		(sheetname "/")
 		(sheetfile "pedalboard-display.kicad_sch")

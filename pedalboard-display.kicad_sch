@@ -3059,6 +3059,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-006"
+			(at 64.77 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "04e4f3c5-81eb-41a0-8090-82ef4cc01ed7")
 		)
@@ -3233,6 +3244,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-013"
+			(at 144.78 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6c887bcb-57a6-4945-8ca6-ea0d46bb3275")
 		)
@@ -3394,6 +3416,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+			(at 52.07 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-017"
 			(at 52.07 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3638,6 +3671,17 @@
 			)
 		)
 		(property "Supplier" "https://www.aliexpress.com/item/1005005253671396.html"
+			(at 119.38 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "DS-001"
 			(at 119.38 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -4145,6 +4189,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 91.44 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 91.44 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -4732,6 +4787,17 @@
 				)
 			)
 		)
+		(property "IPN" "DS-001"
+			(at 160.02 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "8f5f90b6-bbbb-48a6-b761-8c853e76b3a2")
 		)
@@ -5125,6 +5191,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/walsin-technology-corporation/WR04X3300FTL/13239224"
+			(at 168.91 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "R-021"
 			(at 168.91 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5536,6 +5613,17 @@
 				)
 			)
 		)
+		(property "IPN" "J-014"
+			(at 67.31 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "c53f18f3-533f-473f-ba70-dcf10372c509")
 		)
@@ -5624,6 +5712,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+			(at 78.74 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-017"
 			(at 78.74 125.73 0)
 			(hide yes)
 			(show_name no)

@@ -2225,6 +2225,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 135.89 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "633d4ca6-62be-4d22-a67e-a0961dcec41b")
 		)
@@ -2336,6 +2347,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+			(at 124.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-017"
 			(at 124.46 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2467,6 +2489,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 68.58 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a9623b04-c5be-49f7-b317-17ce57ec07dd")
 		)
@@ -2578,6 +2611,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 247.65 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 247.65 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2715,6 +2759,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 168.91 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "40e483c9-32f2-47d1-abf8-ed6a95597ef0")
 		)
@@ -2826,6 +2881,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 123.19 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 123.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -2963,6 +3029,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-006"
+			(at 69.85 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3146e9ee-decf-47f2-aaae-9f3eeeec1d1f")
 		)
@@ -3080,6 +3157,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+			(at 101.6 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-017"
 			(at 101.6 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3423,6 +3511,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-006"
+			(at 140.97 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1fc26e71-cce3-44d1-9437-076d84b05271")
 		)
@@ -3540,6 +3639,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+			(at 146.05 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-017"
 			(at 146.05 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -3671,6 +3781,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 157.48 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5154b31a-79db-4bdf-a70b-507af1d98bd6")
 		)
@@ -3782,6 +3903,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 176.53 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 176.53 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -3909,6 +4041,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 229.87 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 229.87 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4150,6 +4293,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-006"
+			(at 105.41 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2b5c5b88-a7e5-4da6-858a-eafcae2c5914")
 		)
@@ -4277,6 +4431,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-006"
+			(at 158.75 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd3a1c25-cac0-405e-8cae-747569d0013b")
 		)
@@ -4394,6 +4559,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 87.63 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 87.63 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4743,6 +4919,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 45.72 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "da8517dd-82f4-43b8-8a75-422ce59d8b07")
 		)
@@ -4864,6 +5051,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 113.03 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0a83b81d-bb2d-4fb8-8242-d57eada59299")
 		)
@@ -4975,6 +5173,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 52.07 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 52.07 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5112,6 +5321,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 90.17 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4a42c15d-2ea7-4d9d-a722-80867a336cc3")
 		)
@@ -5223,6 +5443,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725"
+			(at 194.31 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "D-006"
 			(at 194.31 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5360,6 +5591,17 @@
 				)
 			)
 		)
+		(property "IPN" "D-006"
+			(at 212.09 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7a2b2de9-4a03-4608-8f2e-920ada5d0ff1")
 		)
@@ -5487,6 +5729,17 @@
 				)
 			)
 		)
+		(property "IPN" "C-017"
+			(at 78.74 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "206f85cf-3a4f-4215-8be3-64fb1057ae10")
 		)
@@ -5598,6 +5851,17 @@
 			)
 		)
 		(property "Supplier" "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734"
+			(at 57.15 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "IPN" "C-017"
 			(at 57.15 116.84 0)
 			(hide yes)
 			(show_name no)
