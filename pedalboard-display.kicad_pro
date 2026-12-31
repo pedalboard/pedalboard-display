@@ -833,7 +833,7 @@
     ]
   ],
   "text_variables": {
-    "GIT_HASH": "34b59b9",
+    "GIT_HASH": "unknown",
     "REVISION": "dev"
   },
   "tuning_profiles": {
