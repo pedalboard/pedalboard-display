@@ -117645,6 +117645,136 @@
 		(layer "Edge.Cuts")
 		(uuid "90a9e2f9-34cd-4c23-9035-c6bee46881a8")
 	)
+	(gr_text "MODE"
+		(at 91.95 51.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "468919eb-48f9-461d-96da-8c4a859a83a0")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "MON"
+		(at 117.55 51.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "b690553d-770f-4296-8f2c-4c1c9c474b30")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "VOL"
+		(at 60.3 29.6 0)
+		(layer "F.SilkS" knockout)
+		(uuid "ff5b430c-3c8c-49cf-bea2-a6392373edc2")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "GAIN"
+		(at 134.1 29.6 0)
+		(layer "F.SilkS" knockout)
+		(uuid "a7437ce8-f8a8-4429-b034-ed6ba2bcb0d9")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.3)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "A"
+		(at 31.05 112.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "9ea65a0c-0af0-4584-b2e0-7d0211f0c17a")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "D"
+		(at 31.05 60.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "afd0a5b7-3480-4de1-8d01-3014856f6f80")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "B"
+		(at 106.05 112.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "c79411fd-709d-4624-a48c-b5ff876a61d2")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "E"
+		(at 106.05 60.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "1b991ff0-e71b-4948-bce3-99ead384dc98")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "C"
+		(at 181.05 112.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "63183b29-2dd3-411c-ae05-fd4222ccac37")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "F"
+		(at 181.05 60.1 0)
+		(layer "F.SilkS" knockout)
+		(uuid "be88ca88-8b27-4748-89a1-b4a4fb64e754")
+		(effects
+			(font
+				(size 2 2)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "${TITLE}\n${COMPANY}\nPCB: v${REVISION} ($:${GIT_HASH})"
 		(at 107 34 0)
 		(layer "B.SilkS")
