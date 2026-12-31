@@ -2,10 +2,10 @@
 	(version "E")
 	(design
 		(source "/__w/pedalboard-display/pedalboard-display/pedalboard-display.kicad_sch")
-		(date "2026-12-31T01:01:13")
+		(date "2026-12-31T01:50:26")
 		(tool "Eeschema 10.0.9-10.0.9~ubuntu26.04.1")
 		(textvar
-			(name "GIT_HASH") "2d07eb9")
+			(name "GIT_HASH") "98443a0")
 		(textvar
 			(name "REVISION") "dev")
 		(sheet
@@ -28,7 +28,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -76,7 +76,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -124,7 +124,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -172,7 +172,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -220,7 +220,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -268,7 +268,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -316,7 +316,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -364,7 +364,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -412,7 +412,7 @@
 				)
 				(comment
 					(number "3")
-					(value "Git commit: 2d07eb9")
+					(value "Git commit: 98443a0")
 				)
 				(comment
 					(number "4")
@@ -449,7 +449,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -464,8 +464,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -509,7 +509,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -524,8 +524,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -569,7 +569,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -584,8 +584,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -635,7 +635,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -650,8 +650,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -1139,7 +1139,7 @@
 			(datasheet "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832")
+					(name "IPN") "J-013")
 				(field
 					(name "Footprint") "Library:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical")
 				(field
@@ -1154,8 +1154,8 @@
 				(description "Generic connector, single row, 01x03, script generated")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832")
+				(name "IPN")
+				(value "J-013")
 			)
 			(property
 				(name "Sheetname")
@@ -1202,7 +1202,7 @@
 			(datasheet "https://www.jst-mfg.com/product/pdf/eng/ePH.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832")
+					(name "IPN") "J-013")
 				(field
 					(name "Footprint") "Library:JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical")
 				(field
@@ -1217,8 +1217,8 @@
 				(description "Generic connector, single row, 01x03, script generated")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/jst-sales-america-inc/B3B-PH-SM4-TB/926832")
+				(name "IPN")
+				(value "J-013")
 			)
 			(property
 				(name "Sheetname")
@@ -1269,7 +1269,7 @@
 			(description "Generic connector, single row, 01x04, script generated")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833")
+					(name "IPN") "J-014")
 				(field
 					(name "Footprint") "Library:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical")
 				(field
@@ -1283,8 +1283,8 @@
 				(description "Generic connector, single row, 01x04, script generated")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/jst-sales-america-inc./B4B-PH-SM4-TB/926833")
+				(name "IPN")
+				(value "J-014")
 			)
 			(property
 				(name "Sheetname")
@@ -1334,7 +1334,7 @@
 			(datasheet "https://www.walsin.com/wp-content/uploads/pdf/WR_datasheet.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/walsin-technology-corporation/WR04X3300FTL/13239224")
+					(name "IPN") "R-021")
 				(field
 					(name "Footprint") "Resistor_SMD:R_0402_1005Metric")
 				(field
@@ -1349,8 +1349,8 @@
 				(description "Resistor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/walsin-technology-corporation/WR04X3300FTL/13239224")
+				(name "IPN")
+				(value "R-021")
 			)
 			(property
 				(name "Sheetname")
@@ -1566,7 +1566,7 @@
 			(datasheet "img/GME12812.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.aliexpress.com/item/1005005253671396.html")
+					(name "IPN") "DS-001")
 				(field
 					(name "Footprint") "Library:OLED_128x128")
 				(field
@@ -1581,8 +1581,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.aliexpress.com/item/1005005253671396.html")
+				(name "IPN")
+				(value "DS-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1624,7 +1624,7 @@
 			(datasheet "img/GME12812.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.aliexpress.com/item/1005005253671396.html")
+					(name "IPN") "DS-001")
 				(field
 					(name "Footprint") "Library:OLED_128x128")
 				(field
@@ -1639,8 +1639,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.aliexpress.com/item/1005005253671396.html")
+				(name "IPN")
+				(value "DS-001")
 			)
 			(property
 				(name "Sheetname")
@@ -1682,7 +1682,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -1697,8 +1697,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -1746,7 +1746,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -1761,8 +1761,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -1810,7 +1810,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -1825,8 +1825,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -1874,7 +1874,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -1889,8 +1889,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -1938,7 +1938,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -1953,8 +1953,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2002,7 +2002,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -2017,8 +2017,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2066,7 +2066,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -2081,8 +2081,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2130,7 +2130,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -2145,8 +2145,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2194,7 +2194,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -2209,8 +2209,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2258,7 +2258,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -2273,8 +2273,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2322,7 +2322,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -2337,8 +2337,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2386,7 +2386,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -2401,8 +2401,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -2450,7 +2450,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2465,8 +2465,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -2520,7 +2520,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2535,8 +2535,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -2590,7 +2590,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2605,8 +2605,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -2660,7 +2660,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2675,8 +2675,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -2730,7 +2730,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2745,8 +2745,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -2800,7 +2800,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2815,8 +2815,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -2870,7 +2870,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2885,8 +2885,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -2940,7 +2940,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -2955,8 +2955,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -3010,7 +3010,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -3025,8 +3025,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -3080,7 +3080,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -3095,8 +3095,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -3150,7 +3150,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -3165,8 +3165,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -3220,7 +3220,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -3235,8 +3235,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -3344,7 +3344,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3359,8 +3359,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3408,7 +3408,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3423,8 +3423,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3472,7 +3472,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3487,8 +3487,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3536,7 +3536,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3551,8 +3551,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3600,7 +3600,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3615,8 +3615,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3664,7 +3664,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3679,8 +3679,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3728,7 +3728,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3743,8 +3743,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3792,7 +3792,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3807,8 +3807,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3856,7 +3856,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3871,8 +3871,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3920,7 +3920,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3935,8 +3935,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -3984,7 +3984,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -3999,8 +3999,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -4048,7 +4048,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -4063,8 +4063,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -4112,7 +4112,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4127,8 +4127,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4182,7 +4182,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4197,8 +4197,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4252,7 +4252,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4267,8 +4267,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4322,7 +4322,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4337,8 +4337,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4392,7 +4392,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4407,8 +4407,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4462,7 +4462,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4477,8 +4477,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4532,7 +4532,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4547,8 +4547,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4602,7 +4602,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4617,8 +4617,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4672,7 +4672,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4687,8 +4687,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4742,7 +4742,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4757,8 +4757,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4812,7 +4812,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4827,8 +4827,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -4882,7 +4882,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -4897,8 +4897,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -5006,7 +5006,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5021,8 +5021,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5070,7 +5070,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5085,8 +5085,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5134,7 +5134,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5149,8 +5149,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5198,7 +5198,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5213,8 +5213,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5262,7 +5262,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5277,8 +5277,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5326,7 +5326,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5341,8 +5341,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5390,7 +5390,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5405,8 +5405,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5454,7 +5454,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5469,8 +5469,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5518,7 +5518,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5533,8 +5533,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5582,7 +5582,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5597,8 +5597,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5646,7 +5646,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5661,8 +5661,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5710,7 +5710,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -5725,8 +5725,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -5774,7 +5774,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -5789,8 +5789,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -5844,7 +5844,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -5859,8 +5859,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -5914,7 +5914,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -5929,8 +5929,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -5984,7 +5984,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -5999,8 +5999,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6054,7 +6054,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6069,8 +6069,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6124,7 +6124,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6139,8 +6139,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6194,7 +6194,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6209,8 +6209,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6264,7 +6264,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6279,8 +6279,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6334,7 +6334,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6349,8 +6349,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6404,7 +6404,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6419,8 +6419,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6474,7 +6474,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6489,8 +6489,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6544,7 +6544,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -6559,8 +6559,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -6668,7 +6668,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -6683,8 +6683,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6732,7 +6732,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -6747,8 +6747,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6796,7 +6796,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -6811,8 +6811,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6860,7 +6860,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -6875,8 +6875,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6924,7 +6924,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -6939,8 +6939,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -6988,7 +6988,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -7003,8 +7003,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -7052,7 +7052,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -7067,8 +7067,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -7116,7 +7116,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -7131,8 +7131,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -7180,7 +7180,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -7195,8 +7195,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -7244,7 +7244,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -7259,8 +7259,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -7308,7 +7308,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -7323,8 +7323,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -7372,7 +7372,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -7387,8 +7387,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -7436,7 +7436,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7451,8 +7451,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7506,7 +7506,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7521,8 +7521,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7576,7 +7576,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7591,8 +7591,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7646,7 +7646,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7661,8 +7661,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7716,7 +7716,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7731,8 +7731,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7786,7 +7786,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7801,8 +7801,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7856,7 +7856,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7871,8 +7871,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7926,7 +7926,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -7941,8 +7941,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -7996,7 +7996,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -8011,8 +8011,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -8066,7 +8066,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -8081,8 +8081,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -8136,7 +8136,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -8151,8 +8151,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -8206,7 +8206,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -8221,8 +8221,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -8330,7 +8330,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8345,8 +8345,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8394,7 +8394,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8409,8 +8409,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8458,7 +8458,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8473,8 +8473,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8522,7 +8522,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8537,8 +8537,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8586,7 +8586,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8601,8 +8601,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8650,7 +8650,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8665,8 +8665,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8714,7 +8714,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8729,8 +8729,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8778,7 +8778,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8793,8 +8793,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8842,7 +8842,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8857,8 +8857,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8906,7 +8906,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8921,8 +8921,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -8970,7 +8970,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -8985,8 +8985,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -9034,7 +9034,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -9049,8 +9049,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -9098,7 +9098,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9113,8 +9113,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9168,7 +9168,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9183,8 +9183,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9238,7 +9238,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9253,8 +9253,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9308,7 +9308,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9323,8 +9323,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9378,7 +9378,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9393,8 +9393,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9448,7 +9448,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9463,8 +9463,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9518,7 +9518,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9533,8 +9533,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9588,7 +9588,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9603,8 +9603,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9658,7 +9658,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9673,8 +9673,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9728,7 +9728,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9743,8 +9743,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9798,7 +9798,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9813,8 +9813,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9868,7 +9868,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -9883,8 +9883,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -9992,7 +9992,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10007,8 +10007,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10056,7 +10056,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10071,8 +10071,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10120,7 +10120,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10135,8 +10135,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10184,7 +10184,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10199,8 +10199,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10248,7 +10248,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10263,8 +10263,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10312,7 +10312,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10327,8 +10327,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10376,7 +10376,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10391,8 +10391,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10440,7 +10440,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10455,8 +10455,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10504,7 +10504,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10519,8 +10519,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10568,7 +10568,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10583,8 +10583,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10632,7 +10632,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10647,8 +10647,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10696,7 +10696,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -10711,8 +10711,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -10760,7 +10760,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -10775,8 +10775,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -10830,7 +10830,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -10845,8 +10845,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -10900,7 +10900,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -10915,8 +10915,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -10970,7 +10970,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -10985,8 +10985,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11040,7 +11040,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11055,8 +11055,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11110,7 +11110,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11125,8 +11125,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11180,7 +11180,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11195,8 +11195,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11250,7 +11250,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11265,8 +11265,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11320,7 +11320,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11335,8 +11335,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11390,7 +11390,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11405,8 +11405,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11460,7 +11460,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11475,8 +11475,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11530,7 +11530,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -11545,8 +11545,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -11654,7 +11654,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -11669,8 +11669,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -11718,7 +11718,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -11733,8 +11733,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -11782,7 +11782,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -11797,8 +11797,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -11846,7 +11846,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -11861,8 +11861,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -11910,7 +11910,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -11925,8 +11925,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -11974,7 +11974,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -11989,8 +11989,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -12038,7 +12038,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -12053,8 +12053,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -12102,7 +12102,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -12117,8 +12117,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -12166,7 +12166,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -12181,8 +12181,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -12230,7 +12230,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -12245,8 +12245,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -12294,7 +12294,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -12309,8 +12309,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -12358,7 +12358,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -12373,8 +12373,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -12422,7 +12422,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12437,8 +12437,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12492,7 +12492,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12507,8 +12507,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12562,7 +12562,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12577,8 +12577,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12632,7 +12632,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12647,8 +12647,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12702,7 +12702,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12717,8 +12717,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12772,7 +12772,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12787,8 +12787,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12842,7 +12842,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12857,8 +12857,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12912,7 +12912,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12927,8 +12927,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -12982,7 +12982,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -12997,8 +12997,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -13052,7 +13052,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -13067,8 +13067,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -13122,7 +13122,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -13137,8 +13137,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -13192,7 +13192,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -13207,8 +13207,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -13316,7 +13316,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13331,8 +13331,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13380,7 +13380,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13395,8 +13395,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13444,7 +13444,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13459,8 +13459,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13508,7 +13508,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13523,8 +13523,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13572,7 +13572,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13587,8 +13587,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13636,7 +13636,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13651,8 +13651,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13700,7 +13700,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13715,8 +13715,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13764,7 +13764,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13779,8 +13779,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13828,7 +13828,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13843,8 +13843,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13892,7 +13892,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13907,8 +13907,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -13956,7 +13956,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -13971,8 +13971,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -14020,7 +14020,7 @@
 			(datasheet "https://media.digikey.com/pdf/Data%20Sheets/Samsung%20PDFs/CL_Series_MLCC_ds.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+					(name "IPN") "C-017")
 				(field
 					(name "Footprint") "Capacitor_SMD:C_0402_1005Metric")
 				(field
@@ -14035,8 +14035,8 @@
 				(description "Unpolarized capacitor")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/de/products/detail/samsung-electro-mechanics/CL05A105KP5NNNC/3886734")
+				(name "IPN")
+				(value "C-017")
 			)
 			(property
 				(name "Sheetname")
@@ -14084,7 +14084,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14099,8 +14099,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14154,7 +14154,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14169,8 +14169,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14224,7 +14224,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14239,8 +14239,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14294,7 +14294,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14309,8 +14309,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14364,7 +14364,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14379,8 +14379,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14434,7 +14434,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14449,8 +14449,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14504,7 +14504,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14519,8 +14519,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14574,7 +14574,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14589,8 +14589,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14644,7 +14644,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14659,8 +14659,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14714,7 +14714,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14729,8 +14729,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14784,7 +14784,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14799,8 +14799,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
@@ -14854,7 +14854,7 @@
 			(datasheet "https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI15TAT5R5G5B_v1.0.pdf")
 			(fields
 				(field
-					(name "Supplier") "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+					(name "IPN") "D-006")
 				(field
 					(name "Footprint") "Library:LED_SK6812_EC15_1.5x1.5mm")
 				(field
@@ -14869,8 +14869,8 @@
 				(description "")
 			)
 			(property
-				(name "Supplier")
-				(value "https://www.digikey.ch/en/products/detail/inolux/IN-PI15TAT5R5G5B/14555725")
+				(name "IPN")
+				(value "D-006")
 			)
 			(property
 				(name "Sheetname")
