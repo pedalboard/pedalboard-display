@@ -14,5 +14,6 @@
 - Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
 - The build generates the files for assembly quotes (positions, parts list, assembly drawings)
 - Solder paste layers are in the zip files for the board makers
+- Removed links to 3D models that no longer exist in the KiCad library
 
 ## 1.0.0 - Initial Version - 2024-19-16
