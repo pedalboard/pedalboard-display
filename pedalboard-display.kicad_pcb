@@ -46234,17 +46234,6 @@
 			(uuid "7afc1393-f262-4781-a79b-2121bc9ef03e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 		(model "${KIPRJMOD}/3d-models/B4B-PH-SM4-TB--3DModel-STEP-510211.STEP"
 			(offset
 				(xyz 0 1.7 0)
@@ -46698,17 +46687,6 @@
 			(uuid "119b7d56-f1b3-4ef7-b6e1-75d61d1955fe")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 		(model "${KIPRJMOD}/3d-models/B3B-PH-SM4-TB(LF)(SN)--3DModel-STEP-269445.STEP"
 			(offset
 				(xyz 0 2 0)
@@ -47747,17 +47725,6 @@
 			(uuid "c78fd185-b032-4b9a-9d05-fffc7b42f763")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_B3B-PH-SM4-TB_1x03-1MP_P2.00mm_Vertical.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
 		(model "${KIPRJMOD}/3d-models/B3B-PH-SM4-TB(LF)(SN)--3DModel-STEP-269445.STEP"
 			(offset
 				(xyz 0 2 0)
