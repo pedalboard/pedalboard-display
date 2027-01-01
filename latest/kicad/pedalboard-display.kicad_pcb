@@ -142,7 +142,7 @@
 			(outputdirectory "")
 		)
 	)
-	(property "GIT_HASH" "480ec27")
+	(property "GIT_HASH" "d61b279")
 	(property "REVISION" "dev")
 	(footprint "Fiducial:Fiducial_1mm_Mask2mm"
 		(layer "F.Cu")
@@ -16391,6 +16391,54 @@
 			)
 			(layer "B.Fab")
 			(uuid "ade6404e-e497-489c-8d4b-008e53e1c82c")
+		)
+		(fp_text user "GND"
+			(at -3.83 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "e1d9ca1e-906c-43cd-bad3-092d14faa496")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "VCC"
+			(at -1.29 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "ab6956cf-011f-4140-be84-fdd7f4f1dfb6")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "SCL"
+			(at 1.25 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "75b8d8d2-cbb1-4dca-be8e-35e910663606")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "SDA"
+			(at 3.79 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "04c04b47-7f3e-42e7-b960-1c945dcd6dac")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
 		)
 		(fp_text user "${REFERENCE}"
 			(at -0.022 -25.3272 180)
@@ -42600,6 +42648,54 @@
 			)
 			(layer "B.Fab")
 			(uuid "3bb319fe-70bc-4873-9811-55d88439758a")
+		)
+		(fp_text user "GND"
+			(at -3.83 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "a5f1746a-a3a1-4f3d-8fd4-804f688a940d")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "VCC"
+			(at -1.29 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "efc3b1a3-328e-49b6-b1d1-d0cb3f54d410")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "SCL"
+			(at 1.25 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "133f171c-62df-4533-b7c6-7ab87e9fb7d0")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(fp_text user "SDA"
+			(at 3.79 -28.2 0)
+			(layer "B.SilkS")
+			(uuid "12eff999-bb49-4d5a-aba2-1fed65cdddd3")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
 		)
 		(fp_text user "${REFERENCE}"
 			(at -0.022 -25.3272 180)
