@@ -346,6 +346,54 @@
 		(layer "B.Fab")
 		(uuid "48847dae-deb1-4058-9b67-4b0c768e88bd")
 	)
+	(fp_text user "SDA"
+		(at 3.79 -28.2 0)
+		(layer "B.SilkS")
+		(uuid "3fc7b1bc-d5e1-45be-be3b-d48552918535")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(fp_text user "SCL"
+		(at 1.25 -28.2 0)
+		(layer "B.SilkS")
+		(uuid "e7604cc7-0fcc-4e2f-a193-24118fd6f747")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(fp_text user "VCC"
+		(at -1.29 -28.2 0)
+		(layer "B.SilkS")
+		(uuid "4ac55633-f443-406a-b57d-8772106c38cc")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(fp_text user "GND"
+		(at -3.83 -28.2 0)
+		(layer "B.SilkS")
+		(uuid "18352d7e-5099-4244-a5f7-8d12f9481f15")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
 	(fp_text user "${REFERENCE}"
 		(at -0.022 -25.3272 180)
 		(layer "B.Fab")
