@@ -10,6 +10,7 @@
 - Upgrade to KiCad 10, footprints updated from the library
 - Cutout for the center screw post of the Hammond 1590DD at the middle button
 - Keep copper 0.3 mm away from the board edge
+- Copper starts 3 mm from the center of the outer display screw holes, so that they can be countersunk by hand
 - Labels for buttons, encoders and single LEDs, same names as on the main board
 - Every part has its InvenTree part number (IPN), manufacturer and supplier are listed in parts.csv
 - The build generates the files for assembly quotes (positions, parts list, assembly drawings)

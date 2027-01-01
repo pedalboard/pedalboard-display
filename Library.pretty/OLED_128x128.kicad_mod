@@ -376,7 +376,7 @@
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(solder_mask_margin 0.85)
-		(clearance 0.85)
+		(clearance 2.15)
 		(uuid "8de12be9-6a48-4b06-9405-07a7eea7d408")
 	)
 	(pad "" np_thru_hole circle
@@ -385,7 +385,7 @@
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(solder_mask_margin 0.85)
-		(clearance 0.85)
+		(clearance 2.15)
 		(uuid "d7fa01eb-6535-4c24-aeb9-dc2c19050fb2")
 	)
 	(pad "" np_thru_hole circle
@@ -394,7 +394,7 @@
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(solder_mask_margin 0.85)
-		(clearance 0.85)
+		(clearance 2.15)
 		(uuid "dbc95710-58fe-43eb-b15c-e6add8b597dc")
 	)
 	(pad "" np_thru_hole circle
@@ -403,7 +403,7 @@
 		(drill 1.7)
 		(layers "*.Cu" "*.Mask")
 		(solder_mask_margin 0.85)
-		(clearance 0.85)
+		(clearance 2.15)
 		(uuid "19ec239a-27ff-4325-9493-64eb8b41225e")
 	)
 	(pad "1" smd rect
